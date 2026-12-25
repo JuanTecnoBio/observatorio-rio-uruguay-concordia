@@ -1,6 +1,6 @@
 {
   "schema_version": "0.2.0",
-  "generated_at": "2026-12-25T03:33:34-03:00",
+  "generated_at": "2026-12-25T11:56:22-03:00",
   "timezone": "America/Argentina/Cordoba",
   "update_status": {
     "state": "partial",
@@ -23,10 +23,10 @@
       "station_name": "CONCORDIA",
       "latitude": -31.4,
       "longitude": -58.017,
-      "observed_at_utc": "2026-12-25T06:00:00Z",
-      "observed_at_local": "2026-12-25T03:00:00-03:00",
-      "retrieved_at": "2026-12-25T03:33:34-03:00",
-      "value": 11.2,
+      "observed_at_utc": "2026-12-25T14:15:00Z",
+      "observed_at_local": "2026-12-25T11:15:00-03:00",
+      "retrieved_at": "2026-12-25T11:56:22-03:00",
+      "value": 11.29,
       "unit": "m",
       "vertical_datum": "cero local no documentado en la ficha consultada",
       "temporal_aggregation": "instantánea",
@@ -41,10 +41,10 @@
       "variable": "turbined_discharge",
       "station_id": "SALTO_GRANDE",
       "station_name": "Salto Grande",
-      "observed_at_utc": "2026-12-25T06:00:00Z",
-      "observed_at_local": "2026-12-25T03:00:00-03:00",
-      "retrieved_at": "2026-12-25T03:33:34-03:00",
-      "value": 8178,
+      "observed_at_utc": "2026-12-25T14:00:00Z",
+      "observed_at_local": "2026-12-25T11:00:00-03:00",
+      "retrieved_at": "2026-12-25T11:56:22-03:00",
+      "value": 7173,
       "unit": "m3/s",
       "quality_flag": "official_preliminary",
       "is_official": true,
@@ -57,10 +57,10 @@
       "variable": "spilled_discharge",
       "station_id": "SALTO_GRANDE",
       "station_name": "Salto Grande",
-      "observed_at_utc": "2026-12-25T06:00:00Z",
-      "observed_at_local": "2026-12-25T03:00:00-03:00",
-      "retrieved_at": "2026-12-25T03:33:34-03:00",
-      "value": 8622,
+      "observed_at_utc": "2026-12-25T14:00:00Z",
+      "observed_at_local": "2026-12-25T11:00:00-03:00",
+      "retrieved_at": "2026-12-25T11:56:22-03:00",
+      "value": 9914,
       "unit": "m3/s",
       "quality_flag": "official_preliminary",
       "is_official": true,
@@ -73,10 +73,10 @@
       "variable": "reservoir_level",
       "station_id": "SALTO_GRANDE",
       "station_name": "Embalse de Salto Grande",
-      "observed_at_utc": "2026-12-25T06:00:00Z",
-      "observed_at_local": "2026-12-25T03:00:00-03:00",
-      "retrieved_at": "2026-12-25T03:33:34-03:00",
-      "value": 33.33,
+      "observed_at_utc": "2026-12-25T14:00:00Z",
+      "observed_at_local": "2026-12-25T11:00:00-03:00",
+      "retrieved_at": "2026-12-25T11:56:22-03:00",
+      "value": 33.77,
       "unit": "m",
       "vertical_datum": "cota CTM; datum no explicitado en la página horaria",
       "temporal_aggregation": "promedio horario",
@@ -105,7 +105,7 @@
     "mean_daily_released_flow_max_m3s": 17800,
     "source_reference": "https://www.saltogrande.org/docs/hidrologia/Comunicado.pdf",
     "quality_flag": "official_preliminary",
-    "retrieved_at": "2026-12-25T03:33:34-03:00"
+    "retrieved_at": "2026-12-25T11:56:22-03:00"
   },
   "history": [
     {
@@ -285,7 +285,7 @@
     {
       "date": "2026-12-25",
       "label": "25 dec",
-      "value": 11.2,
+      "value": 11.29,
       "source": "CTM Salto Grande"
     }
   ],
@@ -370,28 +370,28 @@
     {
       "name": "Concordia",
       "group": "downstream",
-      "value_m": 11.2,
-      "variation_m": 0.2,
+      "value_m": 11.29,
+      "variation_m": 0.08,
       "variation_period_h": 12,
       "trend": "crece",
       "status": "Alerta",
-      "observed_at_local": "2026-12-25T03:00:00-03:00",
+      "observed_at_local": "2026-12-25T11:15:00-03:00",
       "source": "CTM"
     }
   ],
   "signals": {
     "upstream": "5.38 m · seguimiento · crece · 26/09 04:51",
     "rainfall_7d_mm": 12,
-    "released_flow_m3s": 16800
+    "released_flow_m3s": 17087
   },
   "forecast_method": {
     "model_id": "ctm-analog-ensemble-v1.1",
     "label": "Ensamble local de análogos hidrométricos",
     "status": "validated_with_limits",
-    "generated_at": "2026-12-25T03:33:34-03:00",
+    "generated_at": "2026-12-25T11:56:22-03:00",
     "training_source": "CTM Salto Grande · red de estaciones de 15 minutos agregada por día",
     "training_start": "2017-01-01",
-    "training_end": "2026-12-24",
+    "training_end": "2026-12-25",
     "member_count": 60,
     "effective_member_count": 59.7,
     "predictors": [
@@ -431,23 +431,23 @@
     "validation": {
       "strategy": "bloques temporales 60/20/20: entrenamiento, calibración y validación final",
       "training_start": "2017-01-15",
-      "training_end": "2022-12-14",
-      "calibration_start": "2022-12-15",
-      "calibration_end": "2024-12-03",
-      "validation_start": "2024-12-04",
-      "validation_end": "2026-11-24",
+      "training_end": "2022-12-15",
+      "calibration_start": "2022-12-16",
+      "calibration_end": "2024-12-04",
+      "validation_start": "2024-12-05",
+      "validation_end": "2026-11-25",
       "calibration_origins": 103,
       "validation_origins": 103,
       "validation_stride_days": 7,
       "interval_target_coverage": 0.8,
       "conformal_corrections_m": {
-        "1": 0.0,
-        "3": 0.1,
-        "7": 0.48,
-        "14": 0.575,
-        "21": 0.38,
-        "28": 0.015,
-        "30": 0.23
+        "1": 0.175,
+        "3": 0.16,
+        "7": 0.31,
+        "14": 0.61,
+        "21": 0.73,
+        "28": 0.335,
+        "30": 0.44
       },
       "probability_gate": {
         "minimum_cases": 80,
@@ -459,225 +459,225 @@
       "point_metrics": {
         "1": {
           "sample_size": 103,
-          "mae_m": 0.285,
-          "persistence_mae_m": 0.33,
-          "mae_skill_vs_persistence": 0.136,
-          "interval_80_coverage": 0.874,
-          "median_interval_width_m": 1.225,
-          "conformal_correction_m": 0.0,
+          "mae_m": 0.357,
+          "persistence_mae_m": 0.397,
+          "mae_skill_vs_persistence": 0.101,
+          "interval_80_coverage": 0.903,
+          "median_interval_width_m": 1.5,
+          "conformal_correction_m": 0.175,
           "preferred_central": "analog_median"
         },
         "3": {
           "sample_size": 103,
-          "mae_m": 0.537,
-          "persistence_mae_m": 0.73,
-          "mae_skill_vs_persistence": 0.264,
-          "interval_80_coverage": 0.922,
-          "median_interval_width_m": 2.295,
-          "conformal_correction_m": 0.1,
+          "mae_m": 0.588,
+          "persistence_mae_m": 0.75,
+          "mae_skill_vs_persistence": 0.216,
+          "interval_80_coverage": 0.864,
+          "median_interval_width_m": 2.415,
+          "conformal_correction_m": 0.16,
           "preferred_central": "analog_median"
         },
         "7": {
           "sample_size": 103,
-          "mae_m": 1.113,
-          "persistence_mae_m": 1.201,
-          "mae_skill_vs_persistence": 0.073,
-          "interval_80_coverage": 0.864,
-          "median_interval_width_m": 4.07,
-          "conformal_correction_m": 0.48,
+          "mae_m": 1.157,
+          "persistence_mae_m": 1.28,
+          "mae_skill_vs_persistence": 0.096,
+          "interval_80_coverage": 0.835,
+          "median_interval_width_m": 3.685,
+          "conformal_correction_m": 0.31,
           "preferred_central": "analog_median"
         },
         "14": {
           "sample_size": 103,
-          "mae_m": 1.576,
-          "persistence_mae_m": 1.674,
-          "mae_skill_vs_persistence": 0.059,
-          "interval_80_coverage": 0.854,
-          "median_interval_width_m": 6.25,
-          "conformal_correction_m": 0.575,
+          "mae_m": 1.656,
+          "persistence_mae_m": 1.772,
+          "mae_skill_vs_persistence": 0.065,
+          "interval_80_coverage": 0.825,
+          "median_interval_width_m": 6.095,
+          "conformal_correction_m": 0.61,
           "preferred_central": "analog_median"
         },
         "21": {
           "sample_size": 103,
-          "mae_m": 1.94,
-          "persistence_mae_m": 1.977,
-          "mae_skill_vs_persistence": 0.019,
-          "interval_80_coverage": 0.825,
-          "median_interval_width_m": 6.66,
-          "conformal_correction_m": 0.38,
+          "mae_m": 2.027,
+          "persistence_mae_m": 2.005,
+          "mae_skill_vs_persistence": -0.011,
+          "interval_80_coverage": 0.874,
+          "median_interval_width_m": 7.275,
+          "conformal_correction_m": 0.73,
           "preferred_central": "persistence"
         },
         "28": {
           "sample_size": 103,
-          "mae_m": 2.228,
-          "persistence_mae_m": 2.306,
-          "mae_skill_vs_persistence": 0.034,
-          "interval_80_coverage": 0.748,
-          "median_interval_width_m": 6.065,
-          "conformal_correction_m": 0.015,
-          "preferred_central": "analog_median"
+          "mae_m": 2.324,
+          "persistence_mae_m": 2.329,
+          "mae_skill_vs_persistence": 0.002,
+          "interval_80_coverage": 0.786,
+          "median_interval_width_m": 6.705,
+          "conformal_correction_m": 0.335,
+          "preferred_central": "persistence"
         },
         "30": {
           "sample_size": 103,
-          "mae_m": 2.226,
-          "persistence_mae_m": 2.33,
-          "mae_skill_vs_persistence": 0.045,
-          "interval_80_coverage": 0.816,
-          "median_interval_width_m": 6.56,
-          "conformal_correction_m": 0.23,
-          "preferred_central": "analog_median"
+          "mae_m": 2.275,
+          "persistence_mae_m": 2.322,
+          "mae_skill_vs_persistence": 0.02,
+          "interval_80_coverage": 0.825,
+          "median_interval_width_m": 7.185,
+          "conformal_correction_m": 0.44,
+          "preferred_central": "persistence"
         }
       },
       "probability_metrics": {
         "11.00:7": {
           "sample_size": 103,
-          "event_count": 8,
-          "non_event_count": 95,
+          "event_count": 7,
+          "non_event_count": 96,
           "calibration_sample_size": 103,
-          "calibration_event_count": 13,
+          "calibration_event_count": 12,
           "calibration_parameters": {
-            "intercept": -0.444457,
-            "slope": 0.791296
+            "intercept": -0.956718,
+            "slope": 0.890781
           },
           "reference": "frecuencia del evento en el bloque de calibración",
-          "reference_probability": 0.1298,
-          "brier_score": 0.0175,
-          "reference_brier_score": 0.0744,
-          "brier_skill_score": 0.764,
-          "reliability_error": 0.016,
+          "reference_probability": 0.1202,
+          "brier_score": 0.0269,
+          "reference_brier_score": 0.0661,
+          "brier_skill_score": 0.592,
+          "reliability_error": 0.03,
           "enabled": false,
           "reason": "estimación calculada pero con evidencia insuficiente para considerarla validada"
         },
         "11.00:14": {
           "sample_size": 103,
-          "event_count": 11,
-          "non_event_count": 92,
+          "event_count": 10,
+          "non_event_count": 93,
           "calibration_sample_size": 103,
-          "calibration_event_count": 15,
+          "calibration_event_count": 14,
           "calibration_parameters": {
-            "intercept": -0.604096,
-            "slope": 0.704355
+            "intercept": -0.825614,
+            "slope": 0.729321
           },
           "reference": "frecuencia del evento en el bloque de calibración",
-          "reference_probability": 0.149,
-          "brier_score": 0.0408,
-          "reference_brier_score": 0.0972,
-          "brier_skill_score": 0.58,
-          "reliability_error": 0.027,
+          "reference_probability": 0.1394,
+          "brier_score": 0.0529,
+          "reference_brier_score": 0.0895,
+          "brier_skill_score": 0.409,
+          "reliability_error": 0.048,
           "enabled": true,
           "reason": "estimación con validación temporal suficiente"
         },
         "11.00:21": {
           "sample_size": 103,
-          "event_count": 14,
-          "non_event_count": 89,
+          "event_count": 13,
+          "non_event_count": 90,
           "calibration_sample_size": 103,
-          "calibration_event_count": 17,
+          "calibration_event_count": 16,
           "calibration_parameters": {
-            "intercept": -0.376496,
-            "slope": 0.805737
+            "intercept": -0.704483,
+            "slope": 0.720876
           },
           "reference": "frecuencia del evento en el bloque de calibración",
-          "reference_probability": 0.1683,
-          "brier_score": 0.0606,
-          "reference_brier_score": 0.1185,
-          "brier_skill_score": 0.489,
-          "reliability_error": 0.042,
+          "reference_probability": 0.1587,
+          "brier_score": 0.0757,
+          "reference_brier_score": 0.1113,
+          "brier_skill_score": 0.32,
+          "reliability_error": 0.058,
           "enabled": true,
           "reason": "estimación con validación temporal suficiente"
         },
         "11.00:28": {
           "sample_size": 103,
-          "event_count": 17,
-          "non_event_count": 86,
+          "event_count": 16,
+          "non_event_count": 87,
           "calibration_sample_size": 103,
-          "calibration_event_count": 19,
+          "calibration_event_count": 18,
           "calibration_parameters": {
-            "intercept": -0.262236,
-            "slope": 0.794429
+            "intercept": -0.576575,
+            "slope": 0.694098
           },
           "reference": "frecuencia del evento en el bloque de calibración",
-          "reference_probability": 0.1875,
-          "brier_score": 0.0803,
-          "reference_brier_score": 0.1383,
-          "brier_skill_score": 0.419,
-          "reliability_error": 0.046,
+          "reference_probability": 0.1779,
+          "brier_score": 0.0953,
+          "reference_brier_score": 0.1317,
+          "brier_skill_score": 0.277,
+          "reliability_error": 0.07,
           "enabled": true,
           "reason": "estimación con validación temporal suficiente"
         },
         "11.25:7": {
           "sample_size": 103,
-          "event_count": 5,
-          "non_event_count": 98,
+          "event_count": 6,
+          "non_event_count": 97,
           "calibration_sample_size": 103,
           "calibration_event_count": 11,
           "calibration_parameters": {
-            "intercept": -0.463347,
-            "slope": 1.054876
+            "intercept": -0.726519,
+            "slope": 0.93646
           },
           "reference": "frecuencia del evento en el bloque de calibración",
           "reference_probability": 0.1106,
-          "brier_score": 0.0226,
-          "reference_brier_score": 0.05,
-          "brier_skill_score": 0.549,
-          "reliability_error": 0.028,
+          "brier_score": 0.0272,
+          "reference_brier_score": 0.0576,
+          "brier_skill_score": 0.528,
+          "reliability_error": 0.024,
           "enabled": false,
           "reason": "estimación calculada pero con evidencia insuficiente para considerarla validada"
         },
         "11.25:14": {
           "sample_size": 103,
-          "event_count": 8,
-          "non_event_count": 95,
+          "event_count": 9,
+          "non_event_count": 94,
           "calibration_sample_size": 103,
           "calibration_event_count": 13,
           "calibration_parameters": {
-            "intercept": -0.195946,
-            "slope": 1.068233
+            "intercept": -0.682113,
+            "slope": 0.733914
           },
           "reference": "frecuencia del evento en el bloque de calibración",
           "reference_probability": 0.1298,
-          "brier_score": 0.0504,
-          "reference_brier_score": 0.0744,
-          "brier_skill_score": 0.323,
-          "reliability_error": 0.048,
+          "brier_score": 0.0526,
+          "reference_brier_score": 0.0815,
+          "brier_skill_score": 0.355,
+          "reliability_error": 0.049,
           "enabled": false,
           "reason": "estimación calculada pero con evidencia insuficiente para considerarla validada"
         },
         "11.25:21": {
           "sample_size": 103,
-          "event_count": 11,
-          "non_event_count": 92,
+          "event_count": 12,
+          "non_event_count": 91,
           "calibration_sample_size": 103,
           "calibration_event_count": 15,
           "calibration_parameters": {
-            "intercept": -0.41033,
-            "slope": 0.830175
+            "intercept": -0.65733,
+            "slope": 0.661831
           },
           "reference": "frecuencia del evento en el bloque de calibración",
           "reference_probability": 0.149,
-          "brier_score": 0.0686,
-          "reference_brier_score": 0.0972,
-          "brier_skill_score": 0.294,
-          "reliability_error": 0.057,
+          "brier_score": 0.0745,
+          "reference_brier_score": 0.104,
+          "brier_skill_score": 0.284,
+          "reliability_error": 0.036,
           "enabled": true,
           "reason": "estimación con validación temporal suficiente"
         },
         "11.25:28": {
           "sample_size": 103,
-          "event_count": 14,
-          "non_event_count": 89,
+          "event_count": 15,
+          "non_event_count": 88,
           "calibration_sample_size": 103,
           "calibration_event_count": 17,
           "calibration_parameters": {
-            "intercept": -0.378073,
-            "slope": 0.750451
+            "intercept": -0.559908,
+            "slope": 0.631544
           },
           "reference": "frecuencia del evento en el bloque de calibración",
           "reference_probability": 0.1683,
-          "brier_score": 0.0894,
-          "reference_brier_score": 0.1185,
-          "brier_skill_score": 0.245,
-          "reliability_error": 0.066,
+          "brier_score": 0.0956,
+          "reference_brier_score": 0.1249,
+          "brier_skill_score": 0.235,
+          "reliability_error": 0.062,
           "enabled": true,
           "reason": "estimación con validación temporal suficiente"
         },
@@ -688,15 +688,15 @@
           "calibration_sample_size": 103,
           "calibration_event_count": 11,
           "calibration_parameters": {
-            "intercept": -0.197308,
-            "slope": 0.933283
+            "intercept": -0.34096,
+            "slope": 1.014482
           },
           "reference": "frecuencia del evento en el bloque de calibración",
           "reference_probability": 0.1106,
-          "brier_score": 0.0159,
+          "brier_score": 0.0108,
           "reference_brier_score": 0.0425,
-          "brier_skill_score": 0.626,
-          "reliability_error": 0.017,
+          "brier_skill_score": 0.746,
+          "reliability_error": 0.009,
           "enabled": false,
           "reason": "estimación calculada pero con evidencia insuficiente para considerarla validada"
         },
@@ -707,15 +707,15 @@
           "calibration_sample_size": 103,
           "calibration_event_count": 13,
           "calibration_parameters": {
-            "intercept": 0.195457,
-            "slope": 1.103147
+            "intercept": -0.448661,
+            "slope": 0.774234
           },
           "reference": "frecuencia del evento en el bloque de calibración",
           "reference_probability": 0.1298,
-          "brier_score": 0.0344,
+          "brier_score": 0.0278,
           "reference_brier_score": 0.06,
-          "brier_skill_score": 0.427,
-          "reliability_error": 0.026,
+          "brier_skill_score": 0.537,
+          "reliability_error": 0.022,
           "enabled": false,
           "reason": "estimación calculada pero con evidencia insuficiente para considerarla validada"
         },
@@ -726,15 +726,15 @@
           "calibration_sample_size": 103,
           "calibration_event_count": 15,
           "calibration_parameters": {
-            "intercept": -0.118286,
-            "slope": 0.857932
+            "intercept": -0.505455,
+            "slope": 0.667172
           },
           "reference": "frecuencia del evento en el bloque de calibración",
           "reference_probability": 0.149,
-          "brier_score": 0.0475,
+          "brier_score": 0.0454,
           "reference_brier_score": 0.0767,
-          "brier_skill_score": 0.381,
-          "reliability_error": 0.026,
+          "brier_skill_score": 0.408,
+          "reliability_error": 0.008,
           "enabled": false,
           "reason": "estimación calculada pero con evidencia insuficiente para considerarla validada"
         },
@@ -745,91 +745,91 @@
           "calibration_sample_size": 103,
           "calibration_event_count": 17,
           "calibration_parameters": {
-            "intercept": -0.148991,
-            "slope": 0.775986
+            "intercept": -0.439709,
+            "slope": 0.627084
           },
           "reference": "frecuencia del evento en el bloque de calibración",
           "reference_probability": 0.1683,
-          "brier_score": 0.0595,
+          "brier_score": 0.0586,
           "reference_brier_score": 0.0927,
-          "brier_skill_score": 0.359,
+          "brier_skill_score": 0.369,
           "reliability_error": 0.025,
           "enabled": true,
           "reason": "estimación con validación temporal suficiente"
         },
         "11.75:7": {
           "sample_size": 103,
-          "event_count": 2,
-          "non_event_count": 101,
+          "event_count": 3,
+          "non_event_count": 100,
           "calibration_sample_size": 103,
           "calibration_event_count": 10,
           "calibration_parameters": {
-            "intercept": -0.071444,
-            "slope": 0.970186
+            "intercept": 1.351579,
+            "slope": 3.167327
           },
           "reference": "frecuencia del evento en el bloque de calibración",
           "reference_probability": 0.101,
-          "brier_score": 0.0037,
-          "reference_brier_score": 0.0257,
-          "brier_skill_score": 0.855,
-          "reliability_error": 0.018,
+          "brier_score": 0.0202,
+          "reference_brier_score": 0.0334,
+          "brier_skill_score": 0.395,
+          "reliability_error": 0.023,
           "enabled": false,
           "reason": "estimación calculada pero con evidencia insuficiente para considerarla validada"
         },
         "11.75:14": {
           "sample_size": 103,
-          "event_count": 3,
-          "non_event_count": 100,
+          "event_count": 4,
+          "non_event_count": 99,
           "calibration_sample_size": 103,
           "calibration_event_count": 12,
           "calibration_parameters": {
-            "intercept": -0.008536,
-            "slope": 0.952939
+            "intercept": 0.113834,
+            "slope": 1.230634
           },
           "reference": "frecuencia del evento en el bloque de calibración",
           "reference_probability": 0.1202,
-          "brier_score": 0.0174,
-          "reference_brier_score": 0.0366,
-          "brier_skill_score": 0.525,
-          "reliability_error": 0.027,
+          "brier_score": 0.0271,
+          "reference_brier_score": 0.0439,
+          "brier_skill_score": 0.383,
+          "reliability_error": 0.021,
           "enabled": false,
           "reason": "estimación calculada pero con evidencia insuficiente para considerarla validada"
         },
         "11.75:21": {
           "sample_size": 103,
-          "event_count": 4,
-          "non_event_count": 99,
+          "event_count": 5,
+          "non_event_count": 98,
           "calibration_sample_size": 103,
           "calibration_event_count": 14,
           "calibration_parameters": {
-            "intercept": -0.191536,
-            "slope": 0.765145
+            "intercept": -0.015386,
+            "slope": 0.984458
           },
           "reference": "frecuencia del evento en el bloque de calibración",
           "reference_probability": 0.1394,
-          "brier_score": 0.0295,
-          "reference_brier_score": 0.0474,
-          "brier_skill_score": 0.379,
-          "reliability_error": 0.041,
+          "brier_score": 0.0381,
+          "reference_brier_score": 0.0544,
+          "brier_skill_score": 0.3,
+          "reliability_error": 0.033,
           "enabled": false,
           "reason": "estimación calculada pero con evidencia insuficiente para considerarla validada"
         },
         "11.75:28": {
           "sample_size": 103,
-          "event_count": 5,
-          "non_event_count": 98,
+          "event_count": 6,
+          "non_event_count": 97,
           "calibration_sample_size": 103,
           "calibration_event_count": 16,
           "calibration_parameters": {
-            "intercept": -0.304809,
-            "slope": 0.64304
+            "intercept": -0.340565,
+            "slope": 0.671885
           },
           "reference": "frecuencia del evento en el bloque de calibración",
           "reference_probability": 0.1587,
-          "brier_score": 0.0354,
-          "reference_brier_score": 0.0583,
-          "brier_skill_score": 0.394,
-          "reliability_error": 0.053,
+          "brier_score": 0.0415,
+          "reference_brier_score": 0.0649,
+          "brier_skill_score": 0.361,
+          "reliability_error": 0.032,
           "enabled": false,
           "reason": "estimación calculada pero con evidencia insuficiente para considerarla validada"
         },
@@ -840,15 +840,15 @@
           "calibration_sample_size": 103,
           "calibration_event_count": 10,
           "calibration_parameters": {
-            "intercept": 0.293825,
-            "slope": 0.958116
+            "intercept": 2.8135,
+            "slope": 3.83721
           },
           "reference": "frecuencia del evento en el bloque de calibración",
           "reference_probability": 0.101,
-          "brier_score": 0.0044,
+          "brier_score": 0.0098,
           "reference_brier_score": 0.0257,
-          "brier_skill_score": 0.828,
-          "reliability_error": 0.019,
+          "brier_skill_score": 0.617,
+          "reliability_error": 0.013,
           "enabled": false,
           "reason": "estimación calculada pero con evidencia insuficiente para considerarla validada"
         },
@@ -859,15 +859,15 @@
           "calibration_sample_size": 103,
           "calibration_event_count": 12,
           "calibration_parameters": {
-            "intercept": 0.368894,
-            "slope": 1.017499
+            "intercept": 0.583058,
+            "slope": 1.383217
           },
           "reference": "frecuencia del evento en el bloque de calibración",
           "reference_probability": 0.1202,
           "brier_score": 0.019,
           "reference_brier_score": 0.0366,
-          "brier_skill_score": 0.48,
-          "reliability_error": 0.028,
+          "brier_skill_score": 0.481,
+          "reliability_error": 0.017,
           "enabled": false,
           "reason": "estimación calculada pero con evidencia insuficiente para considerarla validada"
         },
@@ -878,15 +878,15 @@
           "calibration_sample_size": 103,
           "calibration_event_count": 14,
           "calibration_parameters": {
-            "intercept": -0.025498,
-            "slope": 0.776147
+            "intercept": 0.214528,
+            "slope": 1.011063
           },
           "reference": "frecuencia del evento en el bloque de calibración",
           "reference_probability": 0.1394,
-          "brier_score": 0.0304,
+          "brier_score": 0.0318,
           "reference_brier_score": 0.0474,
-          "brier_skill_score": 0.359,
-          "reliability_error": 0.042,
+          "brier_skill_score": 0.33,
+          "reliability_error": 0.031,
           "enabled": false,
           "reason": "estimación calculada pero con evidencia insuficiente para considerarla validada"
         },
@@ -897,15 +897,15 @@
           "calibration_sample_size": 103,
           "calibration_event_count": 16,
           "calibration_parameters": {
-            "intercept": -0.154584,
-            "slope": 0.658764
+            "intercept": -0.194173,
+            "slope": 0.674247
           },
           "reference": "frecuencia del evento en el bloque de calibración",
           "reference_probability": 0.1587,
-          "brier_score": 0.0363,
+          "brier_score": 0.0379,
           "reference_brier_score": 0.0583,
-          "brier_skill_score": 0.377,
-          "reliability_error": 0.053,
+          "brier_skill_score": 0.35,
+          "reliability_error": 0.04,
           "enabled": false,
           "reason": "estimación calculada pero con evidencia insuficiente para considerarla validada"
         },
@@ -916,15 +916,15 @@
           "calibration_sample_size": 103,
           "calibration_event_count": 10,
           "calibration_parameters": {
-            "intercept": 1.671863,
-            "slope": 1.480004
+            "intercept": 2.768127,
+            "slope": 2.95542
           },
           "reference": "frecuencia del evento en el bloque de calibración",
           "reference_probability": 0.101,
-          "brier_score": 0.0056,
+          "brier_score": 0.0064,
           "reference_brier_score": 0.0257,
-          "brier_skill_score": 0.781,
-          "reliability_error": 0.018,
+          "brier_skill_score": 0.751,
+          "reliability_error": 0.012,
           "enabled": false,
           "reason": "estimación calculada pero con evidencia insuficiente para considerarla validada"
         },
@@ -935,15 +935,15 @@
           "calibration_sample_size": 103,
           "calibration_event_count": 12,
           "calibration_parameters": {
-            "intercept": 0.844443,
-            "slope": 1.174969
+            "intercept": 0.929603,
+            "slope": 1.420119
           },
           "reference": "frecuencia del evento en el bloque de calibración",
           "reference_probability": 0.1202,
-          "brier_score": 0.0207,
+          "brier_score": 0.0192,
           "reference_brier_score": 0.0366,
-          "brier_skill_score": 0.434,
-          "reliability_error": 0.028,
+          "brier_skill_score": 0.475,
+          "reliability_error": 0.013,
           "enabled": false,
           "reason": "estimación calculada pero con evidencia insuficiente para considerarla validada"
         },
@@ -954,15 +954,15 @@
           "calibration_sample_size": 103,
           "calibration_event_count": 14,
           "calibration_parameters": {
-            "intercept": 0.215149,
-            "slope": 0.826328
+            "intercept": 0.431668,
+            "slope": 1.052104
           },
           "reference": "frecuencia del evento en el bloque de calibración",
           "reference_probability": 0.1394,
-          "brier_score": 0.0312,
+          "brier_score": 0.0317,
           "reference_brier_score": 0.0474,
-          "brier_skill_score": 0.343,
-          "reliability_error": 0.035,
+          "brier_skill_score": 0.333,
+          "reliability_error": 0.025,
           "enabled": false,
           "reason": "estimación calculada pero con evidencia insuficiente para considerarla validada"
         },
@@ -973,15 +973,15 @@
           "calibration_sample_size": 103,
           "calibration_event_count": 16,
           "calibration_parameters": {
-            "intercept": 0.075702,
-            "slope": 0.702384
+            "intercept": -0.092888,
+            "slope": 0.661855
           },
           "reference": "frecuencia del evento en el bloque de calibración",
           "reference_probability": 0.1587,
-          "brier_score": 0.0372,
+          "brier_score": 0.0382,
           "reference_brier_score": 0.0583,
-          "brier_skill_score": 0.362,
-          "reliability_error": 0.047,
+          "brier_skill_score": 0.345,
+          "reliability_error": 0.039,
           "enabled": false,
           "reason": "estimación calculada pero con evidencia insuficiente para considerarla validada"
         }
@@ -1001,52 +1001,52 @@
   "source_status": {
     "pna_alturas": {
       "ok": false,
-      "message": "PNA no disponible: ConnectTimeout: HTTPSConnectionPool(host='contenidosweb.prefecturanaval.gob.ar', port=443): Max retries exceeded with url: /alturas/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='contenidosweb.prefecturanaval.gob.ar', port=443) at 0x7fe3c8be7cb0>, 'Connection to contenidosweb.prefecturanaval.gob.ar timed out. (connect timeout=15)'))",
-      "attempted_at": "2026-12-25T03:33:34-03:00"
+      "message": "PNA no disponible: ConnectTimeout: HTTPSConnectionPool(host='contenidosweb.prefecturanaval.gob.ar', port=443): Max retries exceeded with url: /alturas/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='contenidosweb.prefecturanaval.gob.ar', port=443) at 0x7f17a47e4440>, 'Connection to contenidosweb.prefecturanaval.gob.ar timed out. (connect timeout=15)'))",
+      "attempted_at": "2026-12-25T11:56:22-03:00"
     },
     "ctm_concordia_stage": {
       "ok": true,
       "message": "CTM Puerto Concordia actualizada",
-      "attempted_at": "2026-12-25T03:33:34-03:00"
+      "attempted_at": "2026-12-25T11:56:22-03:00"
     },
     "ctm_historical_network": {
       "ok": true,
       "message": "Red histórica CTM actualizada (5/5 estaciones)",
-      "attempted_at": "2026-12-25T03:33:34-03:00"
+      "attempted_at": "2026-12-25T11:56:22-03:00"
     },
     "ctm_hourly": {
       "ok": true,
       "message": "CTM horaria actualizada",
-      "attempted_at": "2026-12-25T03:33:34-03:00"
+      "attempted_at": "2026-12-25T11:56:22-03:00"
     },
     "ctm_communicado": {
       "ok": true,
       "message": "Comunicado CTM actualizado",
-      "attempted_at": "2026-12-25T03:33:34-03:00"
+      "attempted_at": "2026-12-25T11:56:22-03:00"
     },
     "ctm_precip_forecast": {
       "ok": true,
       "message": "Lluvia CTM actualizada",
-      "attempted_at": "2026-12-25T03:33:34-03:00"
+      "attempted_at": "2026-12-25T11:56:22-03:00"
     },
     "geoglows_ecmwf": {
       "ok": true,
       "message": "GEOGLOWS actualizado; ensamble de caudal archivado",
-      "attempted_at": "2026-12-25T03:33:34-03:00"
+      "attempted_at": "2026-12-25T11:56:22-03:00"
     },
     "local_forecast_model": {
       "ok": true,
       "message": "Ensamble local recalculado y validación temporal disponible",
-      "attempted_at": "2026-12-25T03:33:34-03:00"
+      "attempted_at": "2026-12-25T11:56:22-03:00"
     }
   },
   "projection": [
     {
       "day": 0,
-      "date": "2026-12-25T03:33:34-03:00",
-      "min": 11.2,
-      "central": 11.2,
-      "max": 11.2,
+      "date": "2026-12-25T11:56:22-03:00",
+      "min": 11.29,
+      "central": 11.29,
+      "max": 11.29,
       "interval": "P10–P90 conformalizado",
       "uncertainty": "Moderada",
       "risk": "Medio",
@@ -1055,31 +1055,31 @@
     },
     {
       "day": 1,
-      "date": "2026-12-26T03:33:34-03:00",
-      "min": 10.99,
-      "central": 11.34,
-      "max": 12.12,
+      "date": "2026-12-26T11:56:22-03:00",
+      "min": 10.62,
+      "central": 11.29,
+      "max": 12.32,
       "interval": "P10–P90 conformalizado",
       "uncertainty": "Moderada",
       "risk": "Medio",
       "basis": "ctm_analog_ensemble",
       "validation": {
         "sample_size": 103,
-        "mae_m": 0.285,
-        "persistence_mae_m": 0.33,
-        "mae_skill_vs_persistence": 0.136,
-        "interval_80_coverage": 0.874,
-        "median_interval_width_m": 1.225,
-        "conformal_correction_m": 0.0,
+        "mae_m": 0.357,
+        "persistence_mae_m": 0.397,
+        "mae_skill_vs_persistence": 0.101,
+        "interval_80_coverage": 0.903,
+        "median_interval_width_m": 1.5,
+        "conformal_correction_m": 0.175,
         "preferred_central": "analog_median"
       }
     },
     {
       "day": 2,
-      "date": "2026-12-27T03:33:34-03:00",
-      "min": 10.73,
-      "central": 11.39,
-      "max": 12.31,
+      "date": "2026-12-27T11:56:22-03:00",
+      "min": 10.29,
+      "central": 11.2,
+      "max": 12.23,
       "interval": "P10–P90 conformalizado",
       "uncertainty": "Moderada",
       "risk": "Medio",
@@ -1088,31 +1088,31 @@
     },
     {
       "day": 3,
-      "date": "2026-12-28T03:33:34-03:00",
-      "min": 10.63,
-      "central": 11.44,
-      "max": 12.66,
+      "date": "2026-12-28T11:56:22-03:00",
+      "min": 9.57,
+      "central": 11.1,
+      "max": 12.93,
       "interval": "P10–P90 conformalizado",
       "uncertainty": "Moderada",
       "risk": "Alto",
       "basis": "ctm_analog_ensemble",
       "validation": {
         "sample_size": 103,
-        "mae_m": 0.537,
-        "persistence_mae_m": 0.73,
-        "mae_skill_vs_persistence": 0.264,
-        "interval_80_coverage": 0.922,
-        "median_interval_width_m": 2.295,
-        "conformal_correction_m": 0.1,
+        "mae_m": 0.588,
+        "persistence_mae_m": 0.75,
+        "mae_skill_vs_persistence": 0.216,
+        "interval_80_coverage": 0.864,
+        "median_interval_width_m": 2.415,
+        "conformal_correction_m": 0.16,
         "preferred_central": "analog_median"
       }
     },
     {
       "day": 4,
-      "date": "2026-12-29T03:33:34-03:00",
-      "min": 10.2,
-      "central": 11.5,
-      "max": 13.16,
+      "date": "2026-12-29T11:56:22-03:00",
+      "min": 9.02,
+      "central": 10.97,
+      "max": 12.91,
       "interval": "P10–P90 conformalizado",
       "uncertainty": "Alta",
       "risk": "Alto",
@@ -1121,10 +1121,10 @@
     },
     {
       "day": 5,
-      "date": "2026-12-30T03:33:34-03:00",
-      "min": 9.96,
-      "central": 11.57,
-      "max": 13.72,
+      "date": "2026-12-30T11:56:22-03:00",
+      "min": 8.48,
+      "central": 10.84,
+      "max": 13.12,
       "interval": "P10–P90 conformalizado",
       "uncertainty": "Alta",
       "risk": "Alto",
@@ -1133,10 +1133,10 @@
     },
     {
       "day": 6,
-      "date": "2026-12-31T03:33:34-03:00",
-      "min": 9.44,
-      "central": 11.63,
-      "max": 13.71,
+      "date": "2026-12-31T11:56:22-03:00",
+      "min": 8.32,
+      "central": 10.71,
+      "max": 13.29,
       "interval": "P10–P90 conformalizado",
       "uncertainty": "Alta",
       "risk": "Alto",
@@ -1145,31 +1145,31 @@
     },
     {
       "day": 7,
-      "date": "2027-01-01T03:33:34-03:00",
-      "min": 8.84,
-      "central": 11.7,
-      "max": 14.76,
+      "date": "2027-01-01T11:56:22-03:00",
+      "min": 8.22,
+      "central": 10.59,
+      "max": 13.93,
       "interval": "P10–P90 conformalizado",
       "uncertainty": "Alta",
       "risk": "Alto",
       "basis": "ctm_analog_ensemble",
       "validation": {
         "sample_size": 103,
-        "mae_m": 1.113,
-        "persistence_mae_m": 1.201,
-        "mae_skill_vs_persistence": 0.073,
-        "interval_80_coverage": 0.864,
-        "median_interval_width_m": 4.07,
-        "conformal_correction_m": 0.48,
+        "mae_m": 1.157,
+        "persistence_mae_m": 1.28,
+        "mae_skill_vs_persistence": 0.096,
+        "interval_80_coverage": 0.835,
+        "median_interval_width_m": 3.685,
+        "conformal_correction_m": 0.31,
         "preferred_central": "analog_median"
       }
     },
     {
       "day": 8,
-      "date": "2027-01-02T03:33:34-03:00",
-      "min": 8.4,
-      "central": 11.64,
-      "max": 14.52,
+      "date": "2027-01-02T11:56:22-03:00",
+      "min": 7.99,
+      "central": 10.56,
+      "max": 14.11,
       "interval": "P10–P90 conformalizado",
       "uncertainty": "Muy alta",
       "risk": "Alto",
@@ -1178,10 +1178,10 @@
     },
     {
       "day": 9,
-      "date": "2027-01-03T03:33:34-03:00",
-      "min": 7.98,
-      "central": 11.59,
-      "max": 14.6,
+      "date": "2027-01-03T11:56:22-03:00",
+      "min": 7.74,
+      "central": 10.53,
+      "max": 14.35,
       "interval": "P10–P90 conformalizado",
       "uncertainty": "Muy alta",
       "risk": "Alto",
@@ -1190,10 +1190,10 @@
     },
     {
       "day": 10,
-      "date": "2027-01-04T03:33:34-03:00",
-      "min": 7.97,
-      "central": 11.53,
-      "max": 14.47,
+      "date": "2027-01-04T11:56:22-03:00",
+      "min": 7.65,
+      "central": 10.5,
+      "max": 14.28,
       "interval": "P10–P90 conformalizado",
       "uncertainty": "Muy alta",
       "risk": "Alto",
@@ -1202,10 +1202,10 @@
     },
     {
       "day": 11,
-      "date": "2027-01-05T03:33:34-03:00",
-      "min": 7.97,
-      "central": 11.48,
-      "max": 14.45,
+      "date": "2027-01-05T11:56:22-03:00",
+      "min": 7.02,
+      "central": 10.47,
+      "max": 13.77,
       "interval": "P10–P90 conformalizado",
       "uncertainty": "Muy alta",
       "risk": "Alto",
@@ -1214,10 +1214,10 @@
     },
     {
       "day": 12,
-      "date": "2027-01-06T03:33:34-03:00",
-      "min": 7.47,
-      "central": 11.43,
-      "max": 14.91,
+      "date": "2027-01-06T11:56:22-03:00",
+      "min": 7.0,
+      "central": 10.44,
+      "max": 13.7,
       "interval": "P10–P90 conformalizado",
       "uncertainty": "Muy alta",
       "risk": "Alto",
@@ -1226,10 +1226,10 @@
     },
     {
       "day": 13,
-      "date": "2027-01-07T03:33:34-03:00",
-      "min": 7.3,
-      "central": 11.37,
-      "max": 15.11,
+      "date": "2027-01-07T11:56:22-03:00",
+      "min": 7.15,
+      "central": 10.41,
+      "max": 13.62,
       "interval": "P10–P90 conformalizado",
       "uncertainty": "Muy alta",
       "risk": "Alto",
@@ -1238,31 +1238,31 @@
     },
     {
       "day": 14,
-      "date": "2027-01-08T03:33:34-03:00",
-      "min": 7.94,
-      "central": 11.32,
-      "max": 15.11,
+      "date": "2027-01-08T11:56:22-03:00",
+      "min": 7.01,
+      "central": 10.38,
+      "max": 13.19,
       "interval": "P10–P90 conformalizado",
       "uncertainty": "Muy alta",
       "risk": "Alto",
       "basis": "ctm_analog_ensemble",
       "validation": {
         "sample_size": 103,
-        "mae_m": 1.576,
-        "persistence_mae_m": 1.674,
-        "mae_skill_vs_persistence": 0.059,
-        "interval_80_coverage": 0.854,
-        "median_interval_width_m": 6.25,
-        "conformal_correction_m": 0.575,
+        "mae_m": 1.656,
+        "persistence_mae_m": 1.772,
+        "mae_skill_vs_persistence": 0.065,
+        "interval_80_coverage": 0.825,
+        "median_interval_width_m": 6.095,
+        "conformal_correction_m": 0.61,
         "preferred_central": "analog_median"
       }
     },
     {
       "day": 15,
-      "date": "2027-01-09T03:33:34-03:00",
-      "min": 7.74,
-      "central": 11.3,
-      "max": 15.14,
+      "date": "2027-01-09T11:56:22-03:00",
+      "min": 7.1,
+      "central": 10.51,
+      "max": 13.37,
       "interval": "P10–P90 conformalizado",
       "uncertainty": "Muy alta",
       "risk": "Alto",
@@ -1271,10 +1271,10 @@
     },
     {
       "day": 16,
-      "date": "2027-01-10T03:33:34-03:00",
-      "min": 7.7,
-      "central": 11.29,
-      "max": 15.12,
+      "date": "2027-01-10T11:56:22-03:00",
+      "min": 7.0,
+      "central": 10.64,
+      "max": 13.86,
       "interval": "P10–P90 conformalizado",
       "uncertainty": "Muy alta",
       "risk": "Alto",
@@ -1283,10 +1283,10 @@
     },
     {
       "day": 17,
-      "date": "2027-01-11T03:33:34-03:00",
-      "min": 7.32,
-      "central": 11.27,
-      "max": 15.33,
+      "date": "2027-01-11T11:56:22-03:00",
+      "min": 6.82,
+      "central": 10.77,
+      "max": 13.9,
       "interval": "P10–P90 conformalizado",
       "uncertainty": "Muy alta",
       "risk": "Alto",
@@ -1295,10 +1295,10 @@
     },
     {
       "day": 18,
-      "date": "2027-01-12T03:33:34-03:00",
-      "min": 7.26,
-      "central": 11.25,
-      "max": 15.11,
+      "date": "2027-01-12T11:56:22-03:00",
+      "min": 7.3,
+      "central": 10.9,
+      "max": 13.8,
       "interval": "P10–P90 conformalizado",
       "uncertainty": "Muy alta",
       "risk": "Alto",
@@ -1307,10 +1307,10 @@
     },
     {
       "day": 19,
-      "date": "2027-01-13T03:33:34-03:00",
-      "min": 5.99,
-      "central": 11.23,
-      "max": 15.01,
+      "date": "2027-01-13T11:56:22-03:00",
+      "min": 6.78,
+      "central": 11.03,
+      "max": 14.08,
       "interval": "P10–P90 conformalizado",
       "uncertainty": "Muy alta",
       "risk": "Alto",
@@ -1319,10 +1319,10 @@
     },
     {
       "day": 20,
-      "date": "2027-01-14T03:33:34-03:00",
-      "min": 5.87,
-      "central": 11.22,
-      "max": 14.96,
+      "date": "2027-01-14T11:56:22-03:00",
+      "min": 6.52,
+      "central": 11.16,
+      "max": 15.05,
       "interval": "P10–P90 conformalizado",
       "uncertainty": "Muy alta",
       "risk": "Alto",
@@ -1331,31 +1331,31 @@
     },
     {
       "day": 21,
-      "date": "2027-01-15T03:33:34-03:00",
-      "min": 6.16,
-      "central": 11.2,
-      "max": 14.53,
+      "date": "2027-01-15T11:56:22-03:00",
+      "min": 6.38,
+      "central": 11.29,
+      "max": 14.96,
       "interval": "P10–P90 conformalizado",
       "uncertainty": "Muy alta",
       "risk": "Alto",
       "basis": "ctm_analog_ensemble",
       "validation": {
         "sample_size": 103,
-        "mae_m": 1.94,
-        "persistence_mae_m": 1.977,
-        "mae_skill_vs_persistence": 0.019,
-        "interval_80_coverage": 0.825,
-        "median_interval_width_m": 6.66,
-        "conformal_correction_m": 0.38,
+        "mae_m": 2.027,
+        "persistence_mae_m": 2.005,
+        "mae_skill_vs_persistence": -0.011,
+        "interval_80_coverage": 0.874,
+        "median_interval_width_m": 7.275,
+        "conformal_correction_m": 0.73,
         "preferred_central": "persistence"
       }
     },
     {
       "day": 22,
-      "date": "2027-01-16T03:33:34-03:00",
-      "min": 6.69,
-      "central": 11.05,
-      "max": 14.1,
+      "date": "2027-01-16T11:56:22-03:00",
+      "min": 6.4,
+      "central": 11.29,
+      "max": 15.1,
       "interval": "P10–P90 conformalizado",
       "uncertainty": "Muy alta",
       "risk": "Alto",
@@ -1364,10 +1364,10 @@
     },
     {
       "day": 23,
-      "date": "2027-01-17T03:33:34-03:00",
-      "min": 6.85,
-      "central": 10.9,
-      "max": 13.72,
+      "date": "2027-01-17T11:56:22-03:00",
+      "min": 6.45,
+      "central": 11.29,
+      "max": 15.08,
       "interval": "P10–P90 conformalizado",
       "uncertainty": "Muy alta",
       "risk": "Alto",
@@ -1376,10 +1376,10 @@
     },
     {
       "day": 24,
-      "date": "2027-01-18T03:33:34-03:00",
-      "min": 6.7,
-      "central": 10.75,
-      "max": 13.83,
+      "date": "2027-01-18T11:56:22-03:00",
+      "min": 6.44,
+      "central": 11.29,
+      "max": 14.93,
       "interval": "P10–P90 conformalizado",
       "uncertainty": "Muy alta",
       "risk": "Alto",
@@ -1388,10 +1388,10 @@
     },
     {
       "day": 25,
-      "date": "2027-01-19T03:33:34-03:00",
-      "min": 6.74,
-      "central": 10.6,
-      "max": 13.55,
+      "date": "2027-01-19T11:56:22-03:00",
+      "min": 6.26,
+      "central": 11.29,
+      "max": 15.18,
       "interval": "P10–P90 conformalizado",
       "uncertainty": "Muy alta",
       "risk": "Alto",
@@ -1400,10 +1400,10 @@
     },
     {
       "day": 26,
-      "date": "2027-01-20T03:33:34-03:00",
-      "min": 7.09,
-      "central": 10.45,
-      "max": 13.75,
+      "date": "2027-01-20T11:56:22-03:00",
+      "min": 6.44,
+      "central": 11.29,
+      "max": 15.01,
       "interval": "P10–P90 conformalizado",
       "uncertainty": "Muy alta",
       "risk": "Alto",
@@ -1412,10 +1412,10 @@
     },
     {
       "day": 27,
-      "date": "2027-01-21T03:33:34-03:00",
-      "min": 6.8,
-      "central": 10.3,
-      "max": 14.27,
+      "date": "2027-01-21T11:56:22-03:00",
+      "min": 6.07,
+      "central": 11.29,
+      "max": 15.28,
       "interval": "P10–P90 conformalizado",
       "uncertainty": "Muy alta",
       "risk": "Alto",
@@ -1424,31 +1424,31 @@
     },
     {
       "day": 28,
-      "date": "2027-01-22T03:33:34-03:00",
-      "min": 6.36,
-      "central": 10.14,
-      "max": 14.35,
+      "date": "2027-01-22T11:56:22-03:00",
+      "min": 6.0,
+      "central": 11.29,
+      "max": 15.71,
       "interval": "P10–P90 conformalizado",
       "uncertainty": "Muy alta",
       "risk": "Alto",
       "basis": "ctm_analog_ensemble",
       "validation": {
         "sample_size": 103,
-        "mae_m": 2.228,
-        "persistence_mae_m": 2.306,
-        "mae_skill_vs_persistence": 0.034,
-        "interval_80_coverage": 0.748,
-        "median_interval_width_m": 6.065,
-        "conformal_correction_m": 0.015,
-        "preferred_central": "analog_median"
+        "mae_m": 2.324,
+        "persistence_mae_m": 2.329,
+        "mae_skill_vs_persistence": 0.002,
+        "interval_80_coverage": 0.786,
+        "median_interval_width_m": 6.705,
+        "conformal_correction_m": 0.335,
+        "preferred_central": "persistence"
       }
     },
     {
       "day": 29,
-      "date": "2027-01-23T03:33:34-03:00",
-      "min": 6.58,
-      "central": 10.17,
-      "max": 14.87,
+      "date": "2027-01-23T11:56:22-03:00",
+      "min": 5.95,
+      "central": 11.29,
+      "max": 16.16,
       "interval": "P10–P90 conformalizado",
       "uncertainty": "Muy alta",
       "risk": "Alto",
@@ -1457,29 +1457,29 @@
     },
     {
       "day": 30,
-      "date": "2027-01-24T03:33:34-03:00",
-      "min": 6.24,
-      "central": 10.19,
-      "max": 15.38,
+      "date": "2027-01-24T11:56:22-03:00",
+      "min": 5.55,
+      "central": 11.29,
+      "max": 16.3,
       "interval": "P10–P90 conformalizado",
       "uncertainty": "Muy alta",
       "risk": "Alto",
       "basis": "ctm_analog_ensemble",
       "validation": {
         "sample_size": 103,
-        "mae_m": 2.226,
-        "persistence_mae_m": 2.33,
-        "mae_skill_vs_persistence": 0.045,
-        "interval_80_coverage": 0.816,
-        "median_interval_width_m": 6.56,
-        "conformal_correction_m": 0.23,
-        "preferred_central": "analog_median"
+        "mae_m": 2.275,
+        "persistence_mae_m": 2.322,
+        "mae_skill_vs_persistence": 0.02,
+        "interval_80_coverage": 0.825,
+        "median_interval_width_m": 7.185,
+        "conformal_correction_m": 0.44,
+        "preferred_central": "persistence"
       }
     }
   ],
   "risk_report": {
-    "id": "2026-12-25T03:33:34-03:00",
-    "generated_at": "2026-12-25T03:33:34-03:00",
+    "id": "2026-12-25T11:56:22-03:00",
+    "generated_at": "2026-12-25T11:56:22-03:00",
     "event": {
       "station": "Puerto Concordia",
       "threshold_m": 11.5,
@@ -1494,28 +1494,28 @@
     },
     "data_status": "partial",
     "snapshot": {
-      "concordia_m": 11.2,
-      "released_flow_m3s": 16800,
+      "concordia_m": 11.29,
+      "released_flow_m3s": 17087,
       "rainfall_7d_mm": 12
     },
     "rows": [
       {
         "horizon_days": 7,
         "classification": "ALTO",
-        "central_estimate_pct": 74,
+        "central_estimate_pct": 51,
         "plausible_interval_pct": [
-          62,
-          83
+          38,
+          63
         ],
         "estimate_basis": "raw_analog_frequency",
         "estimate_status": "exploratory",
         "evidence_confidence": "Muy baja",
         "confidence_reason": "Estimación exploratoria: 4 eventos; se requieren 10.",
-        "raw_ensemble_probability_pct": 74,
+        "raw_ensemble_probability_pct": 51,
         "classification_uncertainty": "Moderada",
-        "scenario_min_m": 8.84,
-        "scenario_central_m": 11.7,
-        "scenario_max_m": 14.76,
+        "scenario_min_m": 8.22,
+        "scenario_central_m": 10.59,
+        "scenario_max_m": 13.93,
         "validation": {
           "sample_size": 103,
           "event_count": 4,
@@ -1523,15 +1523,15 @@
           "calibration_sample_size": 103,
           "calibration_event_count": 11,
           "calibration_parameters": {
-            "intercept": -0.197308,
-            "slope": 0.933283
+            "intercept": -0.34096,
+            "slope": 1.014482
           },
           "reference": "frecuencia del evento en el bloque de calibración",
           "reference_probability": 0.1106,
-          "brier_score": 0.0159,
+          "brier_score": 0.0108,
           "reference_brier_score": 0.0425,
-          "brier_skill_score": 0.626,
-          "reliability_error": 0.017,
+          "brier_skill_score": 0.746,
+          "reliability_error": 0.009,
           "enabled": false,
           "reason": "estimación calculada pero con evidencia insuficiente para considerarla validada"
         }
@@ -1539,20 +1539,20 @@
       {
         "horizon_days": 14,
         "classification": "ALTO",
-        "central_estimate_pct": 79,
+        "central_estimate_pct": 55,
         "plausible_interval_pct": [
-          67,
-          88
+          43,
+          67
         ],
         "estimate_basis": "raw_analog_frequency",
         "estimate_status": "exploratory",
         "evidence_confidence": "Baja",
         "confidence_reason": "Estimación exploratoria: 6 eventos; se requieren 10.",
-        "raw_ensemble_probability_pct": 79,
+        "raw_ensemble_probability_pct": 55,
         "classification_uncertainty": "Alta",
-        "scenario_min_m": 7.94,
-        "scenario_central_m": 11.32,
-        "scenario_max_m": 15.11,
+        "scenario_min_m": 7.01,
+        "scenario_central_m": 10.38,
+        "scenario_max_m": 13.19,
         "validation": {
           "sample_size": 103,
           "event_count": 6,
@@ -1560,15 +1560,15 @@
           "calibration_sample_size": 103,
           "calibration_event_count": 13,
           "calibration_parameters": {
-            "intercept": 0.195457,
-            "slope": 1.103147
+            "intercept": -0.448661,
+            "slope": 0.774234
           },
           "reference": "frecuencia del evento en el bloque de calibración",
           "reference_probability": 0.1298,
-          "brier_score": 0.0344,
+          "brier_score": 0.0278,
           "reference_brier_score": 0.06,
-          "brier_skill_score": 0.427,
-          "reliability_error": 0.026,
+          "brier_skill_score": 0.537,
+          "reliability_error": 0.022,
           "enabled": false,
           "reason": "estimación calculada pero con evidencia insuficiente para considerarla validada"
         }
@@ -1576,20 +1576,20 @@
       {
         "horizon_days": 21,
         "classification": "ALTO",
-        "central_estimate_pct": 79,
+        "central_estimate_pct": 55,
         "plausible_interval_pct": [
-          69,
-          89
+          43,
+          67
         ],
         "estimate_basis": "raw_analog_frequency",
         "estimate_status": "exploratory",
         "evidence_confidence": "Baja",
         "confidence_reason": "Estimación exploratoria: 8 eventos; se requieren 10.",
-        "raw_ensemble_probability_pct": 81,
+        "raw_ensemble_probability_pct": 55,
         "classification_uncertainty": "Muy alta",
-        "scenario_min_m": 6.16,
-        "scenario_central_m": 11.2,
-        "scenario_max_m": 14.53,
+        "scenario_min_m": 6.38,
+        "scenario_central_m": 11.29,
+        "scenario_max_m": 14.96,
         "validation": {
           "sample_size": 103,
           "event_count": 8,
@@ -1597,15 +1597,15 @@
           "calibration_sample_size": 103,
           "calibration_event_count": 15,
           "calibration_parameters": {
-            "intercept": -0.118286,
-            "slope": 0.857932
+            "intercept": -0.505455,
+            "slope": 0.667172
           },
           "reference": "frecuencia del evento en el bloque de calibración",
           "reference_probability": 0.149,
-          "brier_score": 0.0475,
+          "brier_score": 0.0454,
           "reference_brier_score": 0.0767,
-          "brier_skill_score": 0.381,
-          "reliability_error": 0.026,
+          "brier_skill_score": 0.408,
+          "reliability_error": 0.008,
           "enabled": false,
           "reason": "estimación calculada pero con evidencia insuficiente para considerarla validada"
         }
@@ -1613,20 +1613,20 @@
       {
         "horizon_days": 28,
         "classification": "ALTO",
-        "central_estimate_pct": 79,
+        "central_estimate_pct": 55,
         "plausible_interval_pct": [
-          62,
-          81
+          37,
+          55
         ],
         "estimate_basis": "platt_calibrated",
         "estimate_status": "validated",
         "evidence_confidence": "Moderada",
         "confidence_reason": "Supera los mínimos de casos, eventos, habilidad de Brier y confiabilidad definidos antes de la validación final.",
-        "raw_ensemble_probability_pct": 81,
+        "raw_ensemble_probability_pct": 59,
         "classification_uncertainty": "Muy alta",
-        "scenario_min_m": 6.36,
-        "scenario_central_m": 10.14,
-        "scenario_max_m": 14.35,
+        "scenario_min_m": 6.0,
+        "scenario_central_m": 11.29,
+        "scenario_max_m": 15.71,
         "validation": {
           "sample_size": 103,
           "event_count": 10,
@@ -1634,14 +1634,14 @@
           "calibration_sample_size": 103,
           "calibration_event_count": 17,
           "calibration_parameters": {
-            "intercept": -0.148991,
-            "slope": 0.775986
+            "intercept": -0.439709,
+            "slope": 0.627084
           },
           "reference": "frecuencia del evento en el bloque de calibración",
           "reference_probability": 0.1683,
-          "brier_score": 0.0595,
+          "brier_score": 0.0586,
           "reference_brier_score": 0.0927,
-          "brier_skill_score": 0.359,
+          "brier_skill_score": 0.369,
           "reliability_error": 0.025,
           "enabled": true,
           "reason": "estimación con validación temporal suficiente"
@@ -1650,8 +1650,8 @@
     ]
   },
   "risk_report_bundle": {
-    "id": "2026-12-25T03:33:34-03:00",
-    "generated_at": "2026-12-25T03:33:34-03:00",
+    "id": "2026-12-25T11:56:22-03:00",
+    "generated_at": "2026-12-25T11:56:22-03:00",
     "station": "Puerto Concordia",
     "method": {
       "method_id": "ctm-analog-ensemble-v1.1",
@@ -1662,8 +1662,8 @@
     },
     "data_status": "partial",
     "snapshot": {
-      "concordia_m": 11.2,
-      "released_flow_m3s": 16800,
+      "concordia_m": 11.29,
+      "released_flow_m3s": 17087,
       "rainfall_7d_mm": 12
     },
     "thresholds": [
@@ -1682,34 +1682,108 @@
             "estimate_basis": "raw_analog_frequency",
             "estimate_status": "exploratory",
             "evidence_confidence": "Baja",
-            "confidence_reason": "Estimación exploratoria: 8 eventos; se requieren 10.",
+            "confidence_reason": "Estimación exploratoria: 7 eventos; se requieren 10.",
             "raw_ensemble_probability_pct": 100,
             "classification_uncertainty": "Moderada",
-            "scenario_min_m": 8.84,
-            "scenario_central_m": 11.7,
-            "scenario_max_m": 14.76,
+            "scenario_min_m": 8.22,
+            "scenario_central_m": 10.59,
+            "scenario_max_m": 13.93,
             "validation": {
               "sample_size": 103,
-              "event_count": 8,
-              "non_event_count": 95,
+              "event_count": 7,
+              "non_event_count": 96,
               "calibration_sample_size": 103,
-              "calibration_event_count": 13,
+              "calibration_event_count": 12,
               "calibration_parameters": {
-                "intercept": -0.444457,
-                "slope": 0.791296
+                "intercept": -0.956718,
+                "slope": 0.890781
               },
               "reference": "frecuencia del evento en el bloque de calibración",
-              "reference_probability": 0.1298,
-              "brier_score": 0.0175,
-              "reference_brier_score": 0.0744,
-              "brier_skill_score": 0.764,
-              "reliability_error": 0.016,
+              "reference_probability": 0.1202,
+              "brier_score": 0.0269,
+              "reference_brier_score": 0.0661,
+              "brier_skill_score": 0.592,
+              "reliability_error": 0.03,
               "enabled": false,
               "reason": "estimación calculada pero con evidencia insuficiente para considerarla validada"
             }
           },
           {
             "horizon_days": 14,
+            "classification": "ALTO",
+            "central_estimate_pct": 100,
+            "plausible_interval_pct": [
+              77,
+              100
+            ],
+            "estimate_basis": "platt_calibrated",
+            "estimate_status": "validated",
+            "evidence_confidence": "Moderada",
+            "confidence_reason": "Supera los mínimos de casos, eventos, habilidad de Brier y confiabilidad definidos antes de la validación final.",
+            "raw_ensemble_probability_pct": 100,
+            "classification_uncertainty": "Alta",
+            "scenario_min_m": 7.01,
+            "scenario_central_m": 10.38,
+            "scenario_max_m": 13.19,
+            "validation": {
+              "sample_size": 103,
+              "event_count": 10,
+              "non_event_count": 93,
+              "calibration_sample_size": 103,
+              "calibration_event_count": 14,
+              "calibration_parameters": {
+                "intercept": -0.825614,
+                "slope": 0.729321
+              },
+              "reference": "frecuencia del evento en el bloque de calibración",
+              "reference_probability": 0.1394,
+              "brier_score": 0.0529,
+              "reference_brier_score": 0.0895,
+              "brier_skill_score": 0.409,
+              "reliability_error": 0.048,
+              "enabled": true,
+              "reason": "estimación con validación temporal suficiente"
+            }
+          },
+          {
+            "horizon_days": 21,
+            "classification": "ALTO",
+            "central_estimate_pct": 100,
+            "plausible_interval_pct": [
+              78,
+              100
+            ],
+            "estimate_basis": "platt_calibrated",
+            "estimate_status": "validated",
+            "evidence_confidence": "Moderada",
+            "confidence_reason": "Supera los mínimos de casos, eventos, habilidad de Brier y confiabilidad definidos antes de la validación final.",
+            "raw_ensemble_probability_pct": 100,
+            "classification_uncertainty": "Muy alta",
+            "scenario_min_m": 6.38,
+            "scenario_central_m": 11.29,
+            "scenario_max_m": 14.96,
+            "validation": {
+              "sample_size": 103,
+              "event_count": 13,
+              "non_event_count": 90,
+              "calibration_sample_size": 103,
+              "calibration_event_count": 16,
+              "calibration_parameters": {
+                "intercept": -0.704483,
+                "slope": 0.720876
+              },
+              "reference": "frecuencia del evento en el bloque de calibración",
+              "reference_probability": 0.1587,
+              "brier_score": 0.0757,
+              "reference_brier_score": 0.1113,
+              "brier_skill_score": 0.32,
+              "reliability_error": 0.058,
+              "enabled": true,
+              "reason": "estimación con validación temporal suficiente"
+            }
+          },
+          {
+            "horizon_days": 28,
             "classification": "ALTO",
             "central_estimate_pct": 100,
             "plausible_interval_pct": [
@@ -1721,100 +1795,26 @@
             "evidence_confidence": "Moderada",
             "confidence_reason": "Supera los mínimos de casos, eventos, habilidad de Brier y confiabilidad definidos antes de la validación final.",
             "raw_ensemble_probability_pct": 100,
-            "classification_uncertainty": "Alta",
-            "scenario_min_m": 7.94,
-            "scenario_central_m": 11.32,
-            "scenario_max_m": 15.11,
-            "validation": {
-              "sample_size": 103,
-              "event_count": 11,
-              "non_event_count": 92,
-              "calibration_sample_size": 103,
-              "calibration_event_count": 15,
-              "calibration_parameters": {
-                "intercept": -0.604096,
-                "slope": 0.704355
-              },
-              "reference": "frecuencia del evento en el bloque de calibración",
-              "reference_probability": 0.149,
-              "brier_score": 0.0408,
-              "reference_brier_score": 0.0972,
-              "brier_skill_score": 0.58,
-              "reliability_error": 0.027,
-              "enabled": true,
-              "reason": "estimación con validación temporal suficiente"
-            }
-          },
-          {
-            "horizon_days": 21,
-            "classification": "ALTO",
-            "central_estimate_pct": 100,
-            "plausible_interval_pct": [
-              86,
-              100
-            ],
-            "estimate_basis": "platt_calibrated",
-            "estimate_status": "validated",
-            "evidence_confidence": "Moderada",
-            "confidence_reason": "Supera los mínimos de casos, eventos, habilidad de Brier y confiabilidad definidos antes de la validación final.",
-            "raw_ensemble_probability_pct": 100,
             "classification_uncertainty": "Muy alta",
-            "scenario_min_m": 6.16,
-            "scenario_central_m": 11.2,
-            "scenario_max_m": 14.53,
+            "scenario_min_m": 6.0,
+            "scenario_central_m": 11.29,
+            "scenario_max_m": 15.71,
             "validation": {
               "sample_size": 103,
-              "event_count": 14,
-              "non_event_count": 89,
+              "event_count": 16,
+              "non_event_count": 87,
               "calibration_sample_size": 103,
-              "calibration_event_count": 17,
+              "calibration_event_count": 18,
               "calibration_parameters": {
-                "intercept": -0.376496,
-                "slope": 0.805737
+                "intercept": -0.576575,
+                "slope": 0.694098
               },
               "reference": "frecuencia del evento en el bloque de calibración",
-              "reference_probability": 0.1683,
-              "brier_score": 0.0606,
-              "reference_brier_score": 0.1185,
-              "brier_skill_score": 0.489,
-              "reliability_error": 0.042,
-              "enabled": true,
-              "reason": "estimación con validación temporal suficiente"
-            }
-          },
-          {
-            "horizon_days": 28,
-            "classification": "ALTO",
-            "central_estimate_pct": 100,
-            "plausible_interval_pct": [
-              87,
-              100
-            ],
-            "estimate_basis": "platt_calibrated",
-            "estimate_status": "validated",
-            "evidence_confidence": "Moderada",
-            "confidence_reason": "Supera los mínimos de casos, eventos, habilidad de Brier y confiabilidad definidos antes de la validación final.",
-            "raw_ensemble_probability_pct": 100,
-            "classification_uncertainty": "Muy alta",
-            "scenario_min_m": 6.36,
-            "scenario_central_m": 10.14,
-            "scenario_max_m": 14.35,
-            "validation": {
-              "sample_size": 103,
-              "event_count": 17,
-              "non_event_count": 86,
-              "calibration_sample_size": 103,
-              "calibration_event_count": 19,
-              "calibration_parameters": {
-                "intercept": -0.262236,
-                "slope": 0.794429
-              },
-              "reference": "frecuencia del evento en el bloque de calibración",
-              "reference_probability": 0.1875,
-              "brier_score": 0.0803,
-              "reference_brier_score": 0.1383,
-              "brier_skill_score": 0.419,
-              "reliability_error": 0.046,
+              "reference_probability": 0.1779,
+              "brier_score": 0.0953,
+              "reference_brier_score": 0.1317,
+              "brier_skill_score": 0.277,
+              "reliability_error": 0.07,
               "enabled": true,
               "reason": "estimación con validación temporal suficiente"
             }
@@ -1828,36 +1828,36 @@
           {
             "horizon_days": 7,
             "classification": "ALTO",
-            "central_estimate_pct": 87,
+            "central_estimate_pct": 100,
             "plausible_interval_pct": [
-              76,
-              94
+              94,
+              100
             ],
             "estimate_basis": "raw_analog_frequency",
             "estimate_status": "exploratory",
             "evidence_confidence": "Baja",
-            "confidence_reason": "Estimación exploratoria: 5 eventos; se requieren 10.",
-            "raw_ensemble_probability_pct": 87,
+            "confidence_reason": "Estimación exploratoria: 6 eventos; se requieren 10.",
+            "raw_ensemble_probability_pct": 100,
             "classification_uncertainty": "Moderada",
-            "scenario_min_m": 8.84,
-            "scenario_central_m": 11.7,
-            "scenario_max_m": 14.76,
+            "scenario_min_m": 8.22,
+            "scenario_central_m": 10.59,
+            "scenario_max_m": 13.93,
             "validation": {
               "sample_size": 103,
-              "event_count": 5,
-              "non_event_count": 98,
+              "event_count": 6,
+              "non_event_count": 97,
               "calibration_sample_size": 103,
               "calibration_event_count": 11,
               "calibration_parameters": {
-                "intercept": -0.463347,
-                "slope": 1.054876
+                "intercept": -0.726519,
+                "slope": 0.93646
               },
               "reference": "frecuencia del evento en el bloque de calibración",
               "reference_probability": 0.1106,
-              "brier_score": 0.0226,
-              "reference_brier_score": 0.05,
-              "brier_skill_score": 0.549,
-              "reliability_error": 0.028,
+              "brier_score": 0.0272,
+              "reference_brier_score": 0.0576,
+              "brier_skill_score": 0.528,
+              "reliability_error": 0.024,
               "enabled": false,
               "reason": "estimación calculada pero con evidencia insuficiente para considerarla validada"
             }
@@ -1865,36 +1865,36 @@
           {
             "horizon_days": 14,
             "classification": "ALTO",
-            "central_estimate_pct": 87,
+            "central_estimate_pct": 100,
             "plausible_interval_pct": [
-              76,
-              94
+              94,
+              100
             ],
             "estimate_basis": "raw_analog_frequency",
             "estimate_status": "exploratory",
             "evidence_confidence": "Baja",
-            "confidence_reason": "Estimación exploratoria: 8 eventos; se requieren 10.",
-            "raw_ensemble_probability_pct": 87,
+            "confidence_reason": "Estimación exploratoria: 9 eventos; se requieren 10.",
+            "raw_ensemble_probability_pct": 100,
             "classification_uncertainty": "Alta",
-            "scenario_min_m": 7.94,
-            "scenario_central_m": 11.32,
-            "scenario_max_m": 15.11,
+            "scenario_min_m": 7.01,
+            "scenario_central_m": 10.38,
+            "scenario_max_m": 13.19,
             "validation": {
               "sample_size": 103,
-              "event_count": 8,
-              "non_event_count": 95,
+              "event_count": 9,
+              "non_event_count": 94,
               "calibration_sample_size": 103,
               "calibration_event_count": 13,
               "calibration_parameters": {
-                "intercept": -0.195946,
-                "slope": 1.068233
+                "intercept": -0.682113,
+                "slope": 0.733914
               },
               "reference": "frecuencia del evento en el bloque de calibración",
               "reference_probability": 0.1298,
-              "brier_score": 0.0504,
-              "reference_brier_score": 0.0744,
-              "brier_skill_score": 0.323,
-              "reliability_error": 0.048,
+              "brier_score": 0.0526,
+              "reference_brier_score": 0.0815,
+              "brier_skill_score": 0.355,
+              "reliability_error": 0.049,
               "enabled": false,
               "reason": "estimación calculada pero con evidencia insuficiente para considerarla validada"
             }
@@ -1902,36 +1902,36 @@
           {
             "horizon_days": 21,
             "classification": "ALTO",
-            "central_estimate_pct": 87,
+            "central_estimate_pct": 100,
             "plausible_interval_pct": [
-              65,
-              88
+              76,
+              100
             ],
             "estimate_basis": "platt_calibrated",
             "estimate_status": "validated",
             "evidence_confidence": "Moderada",
             "confidence_reason": "Supera los mínimos de casos, eventos, habilidad de Brier y confiabilidad definidos antes de la validación final.",
-            "raw_ensemble_probability_pct": 89,
+            "raw_ensemble_probability_pct": 100,
             "classification_uncertainty": "Muy alta",
-            "scenario_min_m": 6.16,
-            "scenario_central_m": 11.2,
-            "scenario_max_m": 14.53,
+            "scenario_min_m": 6.38,
+            "scenario_central_m": 11.29,
+            "scenario_max_m": 14.96,
             "validation": {
               "sample_size": 103,
-              "event_count": 11,
-              "non_event_count": 92,
+              "event_count": 12,
+              "non_event_count": 91,
               "calibration_sample_size": 103,
               "calibration_event_count": 15,
               "calibration_parameters": {
-                "intercept": -0.41033,
-                "slope": 0.830175
+                "intercept": -0.65733,
+                "slope": 0.661831
               },
               "reference": "frecuencia del evento en el bloque de calibración",
               "reference_probability": 0.149,
-              "brier_score": 0.0686,
-              "reference_brier_score": 0.0972,
-              "brier_skill_score": 0.294,
-              "reliability_error": 0.057,
+              "brier_score": 0.0745,
+              "reference_brier_score": 0.104,
+              "brier_skill_score": 0.284,
+              "reliability_error": 0.036,
               "enabled": true,
               "reason": "estimación con validación temporal suficiente"
             }
@@ -1939,36 +1939,36 @@
           {
             "horizon_days": 28,
             "classification": "ALTO",
-            "central_estimate_pct": 87,
+            "central_estimate_pct": 100,
             "plausible_interval_pct": [
-              64,
-              87
+              76,
+              100
             ],
             "estimate_basis": "platt_calibrated",
             "estimate_status": "validated",
             "evidence_confidence": "Moderada",
             "confidence_reason": "Supera los mínimos de casos, eventos, habilidad de Brier y confiabilidad definidos antes de la validación final.",
-            "raw_ensemble_probability_pct": 89,
+            "raw_ensemble_probability_pct": 100,
             "classification_uncertainty": "Muy alta",
-            "scenario_min_m": 6.36,
-            "scenario_central_m": 10.14,
-            "scenario_max_m": 14.35,
+            "scenario_min_m": 6.0,
+            "scenario_central_m": 11.29,
+            "scenario_max_m": 15.71,
             "validation": {
               "sample_size": 103,
-              "event_count": 14,
-              "non_event_count": 89,
+              "event_count": 15,
+              "non_event_count": 88,
               "calibration_sample_size": 103,
               "calibration_event_count": 17,
               "calibration_parameters": {
-                "intercept": -0.378073,
-                "slope": 0.750451
+                "intercept": -0.559908,
+                "slope": 0.631544
               },
               "reference": "frecuencia del evento en el bloque de calibración",
               "reference_probability": 0.1683,
-              "brier_score": 0.0894,
-              "reference_brier_score": 0.1185,
-              "brier_skill_score": 0.245,
-              "reliability_error": 0.066,
+              "brier_score": 0.0956,
+              "reference_brier_score": 0.1249,
+              "brier_skill_score": 0.235,
+              "reliability_error": 0.062,
               "enabled": true,
               "reason": "estimación con validación temporal suficiente"
             }
@@ -1982,20 +1982,20 @@
           {
             "horizon_days": 7,
             "classification": "ALTO",
-            "central_estimate_pct": 74,
+            "central_estimate_pct": 51,
             "plausible_interval_pct": [
-              62,
-              83
+              38,
+              63
             ],
             "estimate_basis": "raw_analog_frequency",
             "estimate_status": "exploratory",
             "evidence_confidence": "Muy baja",
             "confidence_reason": "Estimación exploratoria: 4 eventos; se requieren 10.",
-            "raw_ensemble_probability_pct": 74,
+            "raw_ensemble_probability_pct": 51,
             "classification_uncertainty": "Moderada",
-            "scenario_min_m": 8.84,
-            "scenario_central_m": 11.7,
-            "scenario_max_m": 14.76,
+            "scenario_min_m": 8.22,
+            "scenario_central_m": 10.59,
+            "scenario_max_m": 13.93,
             "validation": {
               "sample_size": 103,
               "event_count": 4,
@@ -2003,15 +2003,15 @@
               "calibration_sample_size": 103,
               "calibration_event_count": 11,
               "calibration_parameters": {
-                "intercept": -0.197308,
-                "slope": 0.933283
+                "intercept": -0.34096,
+                "slope": 1.014482
               },
               "reference": "frecuencia del evento en el bloque de calibración",
               "reference_probability": 0.1106,
-              "brier_score": 0.0159,
+              "brier_score": 0.0108,
               "reference_brier_score": 0.0425,
-              "brier_skill_score": 0.626,
-              "reliability_error": 0.017,
+              "brier_skill_score": 0.746,
+              "reliability_error": 0.009,
               "enabled": false,
               "reason": "estimación calculada pero con evidencia insuficiente para considerarla validada"
             }
@@ -2019,20 +2019,20 @@
           {
             "horizon_days": 14,
             "classification": "ALTO",
-            "central_estimate_pct": 79,
+            "central_estimate_pct": 55,
             "plausible_interval_pct": [
-              67,
-              88
+              43,
+              67
             ],
             "estimate_basis": "raw_analog_frequency",
             "estimate_status": "exploratory",
             "evidence_confidence": "Baja",
             "confidence_reason": "Estimación exploratoria: 6 eventos; se requieren 10.",
-            "raw_ensemble_probability_pct": 79,
+            "raw_ensemble_probability_pct": 55,
             "classification_uncertainty": "Alta",
-            "scenario_min_m": 7.94,
-            "scenario_central_m": 11.32,
-            "scenario_max_m": 15.11,
+            "scenario_min_m": 7.01,
+            "scenario_central_m": 10.38,
+            "scenario_max_m": 13.19,
             "validation": {
               "sample_size": 103,
               "event_count": 6,
@@ -2040,15 +2040,15 @@
               "calibration_sample_size": 103,
               "calibration_event_count": 13,
               "calibration_parameters": {
-                "intercept": 0.195457,
-                "slope": 1.103147
+                "intercept": -0.448661,
+                "slope": 0.774234
               },
               "reference": "frecuencia del evento en el bloque de calibración",
               "reference_probability": 0.1298,
-              "brier_score": 0.0344,
+              "brier_score": 0.0278,
               "reference_brier_score": 0.06,
-              "brier_skill_score": 0.427,
-              "reliability_error": 0.026,
+              "brier_skill_score": 0.537,
+              "reliability_error": 0.022,
               "enabled": false,
               "reason": "estimación calculada pero con evidencia insuficiente para considerarla validada"
             }
@@ -2056,20 +2056,20 @@
           {
             "horizon_days": 21,
             "classification": "ALTO",
-            "central_estimate_pct": 79,
+            "central_estimate_pct": 55,
             "plausible_interval_pct": [
-              69,
-              89
+              43,
+              67
             ],
             "estimate_basis": "raw_analog_frequency",
             "estimate_status": "exploratory",
             "evidence_confidence": "Baja",
             "confidence_reason": "Estimación exploratoria: 8 eventos; se requieren 10.",
-            "raw_ensemble_probability_pct": 81,
+            "raw_ensemble_probability_pct": 55,
             "classification_uncertainty": "Muy alta",
-            "scenario_min_m": 6.16,
-            "scenario_central_m": 11.2,
-            "scenario_max_m": 14.53,
+            "scenario_min_m": 6.38,
+            "scenario_central_m": 11.29,
+            "scenario_max_m": 14.96,
             "validation": {
               "sample_size": 103,
               "event_count": 8,
@@ -2077,15 +2077,15 @@
               "calibration_sample_size": 103,
               "calibration_event_count": 15,
               "calibration_parameters": {
-                "intercept": -0.118286,
-                "slope": 0.857932
+                "intercept": -0.505455,
+                "slope": 0.667172
               },
               "reference": "frecuencia del evento en el bloque de calibración",
               "reference_probability": 0.149,
-              "brier_score": 0.0475,
+              "brier_score": 0.0454,
               "reference_brier_score": 0.0767,
-              "brier_skill_score": 0.381,
-              "reliability_error": 0.026,
+              "brier_skill_score": 0.408,
+              "reliability_error": 0.008,
               "enabled": false,
               "reason": "estimación calculada pero con evidencia insuficiente para considerarla validada"
             }
@@ -2093,20 +2093,20 @@
           {
             "horizon_days": 28,
             "classification": "ALTO",
-            "central_estimate_pct": 79,
+            "central_estimate_pct": 55,
             "plausible_interval_pct": [
-              62,
-              81
+              37,
+              55
             ],
             "estimate_basis": "platt_calibrated",
             "estimate_status": "validated",
             "evidence_confidence": "Moderada",
             "confidence_reason": "Supera los mínimos de casos, eventos, habilidad de Brier y confiabilidad definidos antes de la validación final.",
-            "raw_ensemble_probability_pct": 81,
+            "raw_ensemble_probability_pct": 59,
             "classification_uncertainty": "Muy alta",
-            "scenario_min_m": 6.36,
-            "scenario_central_m": 10.14,
-            "scenario_max_m": 14.35,
+            "scenario_min_m": 6.0,
+            "scenario_central_m": 11.29,
+            "scenario_max_m": 15.71,
             "validation": {
               "sample_size": 103,
               "event_count": 10,
@@ -2114,14 +2114,14 @@
               "calibration_sample_size": 103,
               "calibration_event_count": 17,
               "calibration_parameters": {
-                "intercept": -0.148991,
-                "slope": 0.775986
+                "intercept": -0.439709,
+                "slope": 0.627084
               },
               "reference": "frecuencia del evento en el bloque de calibración",
               "reference_probability": 0.1683,
-              "brier_score": 0.0595,
+              "brier_score": 0.0586,
               "reference_brier_score": 0.0927,
-              "brier_skill_score": 0.359,
+              "brier_skill_score": 0.369,
               "reliability_error": 0.025,
               "enabled": true,
               "reason": "estimación con validación temporal suficiente"
@@ -2135,37 +2135,37 @@
         "rows": [
           {
             "horizon_days": 7,
-            "classification": "ALTO",
-            "central_estimate_pct": 60,
+            "classification": "MEDIO",
+            "central_estimate_pct": 39,
             "plausible_interval_pct": [
-              47,
-              71
+              28,
+              52
             ],
             "estimate_basis": "raw_analog_frequency",
             "estimate_status": "exploratory",
             "evidence_confidence": "Muy baja",
-            "confidence_reason": "Estimación exploratoria: 2 eventos; se requieren 10.",
-            "raw_ensemble_probability_pct": 60,
+            "confidence_reason": "Estimación exploratoria: 3 eventos; se requieren 10.",
+            "raw_ensemble_probability_pct": 39,
             "classification_uncertainty": "Moderada",
-            "scenario_min_m": 8.84,
-            "scenario_central_m": 11.7,
-            "scenario_max_m": 14.76,
+            "scenario_min_m": 8.22,
+            "scenario_central_m": 10.59,
+            "scenario_max_m": 13.93,
             "validation": {
               "sample_size": 103,
-              "event_count": 2,
-              "non_event_count": 101,
+              "event_count": 3,
+              "non_event_count": 100,
               "calibration_sample_size": 103,
               "calibration_event_count": 10,
               "calibration_parameters": {
-                "intercept": -0.071444,
-                "slope": 0.970186
+                "intercept": 1.351579,
+                "slope": 3.167327
               },
               "reference": "frecuencia del evento en el bloque de calibración",
               "reference_probability": 0.101,
-              "brier_score": 0.0037,
-              "reference_brier_score": 0.0257,
-              "brier_skill_score": 0.855,
-              "reliability_error": 0.018,
+              "brier_score": 0.0202,
+              "reference_brier_score": 0.0334,
+              "brier_skill_score": 0.395,
+              "reliability_error": 0.023,
               "enabled": false,
               "reason": "estimación calculada pero con evidencia insuficiente para considerarla validada"
             }
@@ -2173,36 +2173,36 @@
           {
             "horizon_days": 14,
             "classification": "ALTO",
-            "central_estimate_pct": 69,
+            "central_estimate_pct": 50,
             "plausible_interval_pct": [
-              56,
-              79
+              38,
+              63
             ],
             "estimate_basis": "raw_analog_frequency",
             "estimate_status": "exploratory",
             "evidence_confidence": "Muy baja",
-            "confidence_reason": "Estimación exploratoria: 3 eventos; se requieren 10.",
-            "raw_ensemble_probability_pct": 69,
+            "confidence_reason": "Estimación exploratoria: 4 eventos; se requieren 10.",
+            "raw_ensemble_probability_pct": 50,
             "classification_uncertainty": "Alta",
-            "scenario_min_m": 7.94,
-            "scenario_central_m": 11.32,
-            "scenario_max_m": 15.11,
+            "scenario_min_m": 7.01,
+            "scenario_central_m": 10.38,
+            "scenario_max_m": 13.19,
             "validation": {
               "sample_size": 103,
-              "event_count": 3,
-              "non_event_count": 100,
+              "event_count": 4,
+              "non_event_count": 99,
               "calibration_sample_size": 103,
               "calibration_event_count": 12,
               "calibration_parameters": {
-                "intercept": -0.008536,
-                "slope": 0.952939
+                "intercept": 0.113834,
+                "slope": 1.230634
               },
               "reference": "frecuencia del evento en el bloque de calibración",
               "reference_probability": 0.1202,
-              "brier_score": 0.0174,
-              "reference_brier_score": 0.0366,
-              "brier_skill_score": 0.525,
-              "reliability_error": 0.027,
+              "brier_score": 0.0271,
+              "reference_brier_score": 0.0439,
+              "brier_skill_score": 0.383,
+              "reliability_error": 0.021,
               "enabled": false,
               "reason": "estimación calculada pero con evidencia insuficiente para considerarla validada"
             }
@@ -2210,36 +2210,36 @@
           {
             "horizon_days": 21,
             "classification": "ALTO",
-            "central_estimate_pct": 72,
+            "central_estimate_pct": 50,
             "plausible_interval_pct": [
-              60,
-              82
+              38,
+              63
             ],
             "estimate_basis": "raw_analog_frequency",
             "estimate_status": "exploratory",
-            "evidence_confidence": "Muy baja",
-            "confidence_reason": "Estimación exploratoria: 4 eventos; se requieren 10.",
-            "raw_ensemble_probability_pct": 72,
+            "evidence_confidence": "Baja",
+            "confidence_reason": "Estimación exploratoria: 5 eventos; se requieren 10.",
+            "raw_ensemble_probability_pct": 50,
             "classification_uncertainty": "Muy alta",
-            "scenario_min_m": 6.16,
-            "scenario_central_m": 11.2,
-            "scenario_max_m": 14.53,
+            "scenario_min_m": 6.38,
+            "scenario_central_m": 11.29,
+            "scenario_max_m": 14.96,
             "validation": {
               "sample_size": 103,
-              "event_count": 4,
-              "non_event_count": 99,
+              "event_count": 5,
+              "non_event_count": 98,
               "calibration_sample_size": 103,
               "calibration_event_count": 14,
               "calibration_parameters": {
-                "intercept": -0.191536,
-                "slope": 0.765145
+                "intercept": -0.015386,
+                "slope": 0.984458
               },
               "reference": "frecuencia del evento en el bloque de calibración",
               "reference_probability": 0.1394,
-              "brier_score": 0.0295,
-              "reference_brier_score": 0.0474,
-              "brier_skill_score": 0.379,
-              "reliability_error": 0.041,
+              "brier_score": 0.0381,
+              "reference_brier_score": 0.0544,
+              "brier_skill_score": 0.3,
+              "reliability_error": 0.033,
               "enabled": false,
               "reason": "estimación calculada pero con evidencia insuficiente para considerarla validada"
             }
@@ -2247,36 +2247,36 @@
           {
             "horizon_days": 28,
             "classification": "ALTO",
-            "central_estimate_pct": 72,
+            "central_estimate_pct": 50,
             "plausible_interval_pct": [
-              61,
-              83
+              41,
+              66
             ],
             "estimate_basis": "raw_analog_frequency",
             "estimate_status": "exploratory",
             "evidence_confidence": "Baja",
-            "confidence_reason": "Estimación exploratoria: 5 eventos; se requieren 10.",
-            "raw_ensemble_probability_pct": 74,
+            "confidence_reason": "Estimación exploratoria: 6 eventos; se requieren 10.",
+            "raw_ensemble_probability_pct": 54,
             "classification_uncertainty": "Muy alta",
-            "scenario_min_m": 6.36,
-            "scenario_central_m": 10.14,
-            "scenario_max_m": 14.35,
+            "scenario_min_m": 6.0,
+            "scenario_central_m": 11.29,
+            "scenario_max_m": 15.71,
             "validation": {
               "sample_size": 103,
-              "event_count": 5,
-              "non_event_count": 98,
+              "event_count": 6,
+              "non_event_count": 97,
               "calibration_sample_size": 103,
               "calibration_event_count": 16,
               "calibration_parameters": {
-                "intercept": -0.304809,
-                "slope": 0.64304
+                "intercept": -0.340565,
+                "slope": 0.671885
               },
               "reference": "frecuencia del evento en el bloque de calibración",
               "reference_probability": 0.1587,
-              "brier_score": 0.0354,
-              "reference_brier_score": 0.0583,
-              "brier_skill_score": 0.394,
-              "reliability_error": 0.053,
+              "brier_score": 0.0415,
+              "reference_brier_score": 0.0649,
+              "brier_skill_score": 0.361,
+              "reliability_error": 0.032,
               "enabled": false,
               "reason": "estimación calculada pero con evidencia insuficiente para considerarla validada"
             }
@@ -2289,21 +2289,21 @@
         "rows": [
           {
             "horizon_days": 7,
-            "classification": "ALTO",
-            "central_estimate_pct": 55,
+            "classification": "MEDIO",
+            "central_estimate_pct": 34,
             "plausible_interval_pct": [
-              42,
-              67
+              23,
+              47
             ],
             "estimate_basis": "raw_analog_frequency",
             "estimate_status": "exploratory",
             "evidence_confidence": "Muy baja",
             "confidence_reason": "Estimación exploratoria: 2 eventos; se requieren 10.",
-            "raw_ensemble_probability_pct": 55,
+            "raw_ensemble_probability_pct": 34,
             "classification_uncertainty": "Moderada",
-            "scenario_min_m": 8.84,
-            "scenario_central_m": 11.7,
-            "scenario_max_m": 14.76,
+            "scenario_min_m": 8.22,
+            "scenario_central_m": 10.59,
+            "scenario_max_m": 13.93,
             "validation": {
               "sample_size": 103,
               "event_count": 2,
@@ -2311,36 +2311,36 @@
               "calibration_sample_size": 103,
               "calibration_event_count": 10,
               "calibration_parameters": {
-                "intercept": 0.293825,
-                "slope": 0.958116
+                "intercept": 2.8135,
+                "slope": 3.83721
               },
               "reference": "frecuencia del evento en el bloque de calibración",
               "reference_probability": 0.101,
-              "brier_score": 0.0044,
+              "brier_score": 0.0098,
               "reference_brier_score": 0.0257,
-              "brier_skill_score": 0.828,
-              "reliability_error": 0.019,
+              "brier_skill_score": 0.617,
+              "reliability_error": 0.013,
               "enabled": false,
               "reason": "estimación calculada pero con evidencia insuficiente para considerarla validada"
             }
           },
           {
             "horizon_days": 14,
-            "classification": "ALTO",
-            "central_estimate_pct": 63,
+            "classification": "MEDIO",
+            "central_estimate_pct": 44,
             "plausible_interval_pct": [
-              51,
-              74
+              32,
+              57
             ],
             "estimate_basis": "raw_analog_frequency",
             "estimate_status": "exploratory",
             "evidence_confidence": "Muy baja",
             "confidence_reason": "Estimación exploratoria: 3 eventos; se requieren 10.",
-            "raw_ensemble_probability_pct": 63,
+            "raw_ensemble_probability_pct": 44,
             "classification_uncertainty": "Alta",
-            "scenario_min_m": 7.94,
-            "scenario_central_m": 11.32,
-            "scenario_max_m": 15.11,
+            "scenario_min_m": 7.01,
+            "scenario_central_m": 10.38,
+            "scenario_max_m": 13.19,
             "validation": {
               "sample_size": 103,
               "event_count": 3,
@@ -2348,15 +2348,15 @@
               "calibration_sample_size": 103,
               "calibration_event_count": 12,
               "calibration_parameters": {
-                "intercept": 0.368894,
-                "slope": 1.017499
+                "intercept": 0.583058,
+                "slope": 1.383217
               },
               "reference": "frecuencia del evento en el bloque de calibración",
               "reference_probability": 0.1202,
               "brier_score": 0.019,
               "reference_brier_score": 0.0366,
-              "brier_skill_score": 0.48,
-              "reliability_error": 0.028,
+              "brier_skill_score": 0.481,
+              "reliability_error": 0.017,
               "enabled": false,
               "reason": "estimación calculada pero con evidencia insuficiente para considerarla validada"
             }
@@ -2364,20 +2364,20 @@
           {
             "horizon_days": 21,
             "classification": "ALTO",
-            "central_estimate_pct": 65,
+            "central_estimate_pct": 49,
             "plausible_interval_pct": [
-              52,
-              76
+              36,
+              61
             ],
             "estimate_basis": "raw_analog_frequency",
             "estimate_status": "exploratory",
             "evidence_confidence": "Muy baja",
             "confidence_reason": "Estimación exploratoria: 4 eventos; se requieren 10.",
-            "raw_ensemble_probability_pct": 65,
+            "raw_ensemble_probability_pct": 49,
             "classification_uncertainty": "Muy alta",
-            "scenario_min_m": 6.16,
-            "scenario_central_m": 11.2,
-            "scenario_max_m": 14.53,
+            "scenario_min_m": 6.38,
+            "scenario_central_m": 11.29,
+            "scenario_max_m": 14.96,
             "validation": {
               "sample_size": 103,
               "event_count": 4,
@@ -2385,15 +2385,15 @@
               "calibration_sample_size": 103,
               "calibration_event_count": 14,
               "calibration_parameters": {
-                "intercept": -0.025498,
-                "slope": 0.776147
+                "intercept": 0.214528,
+                "slope": 1.011063
               },
               "reference": "frecuencia del evento en el bloque de calibración",
               "reference_probability": 0.1394,
-              "brier_score": 0.0304,
+              "brier_score": 0.0318,
               "reference_brier_score": 0.0474,
-              "brier_skill_score": 0.359,
-              "reliability_error": 0.042,
+              "brier_skill_score": 0.33,
+              "reliability_error": 0.031,
               "enabled": false,
               "reason": "estimación calculada pero con evidencia insuficiente para considerarla validada"
             }
@@ -2401,20 +2401,20 @@
           {
             "horizon_days": 28,
             "classification": "ALTO",
-            "central_estimate_pct": 68,
+            "central_estimate_pct": 49,
             "plausible_interval_pct": [
-              55,
-              78
+              38,
+              63
             ],
             "estimate_basis": "raw_analog_frequency",
             "estimate_status": "exploratory",
             "evidence_confidence": "Baja",
             "confidence_reason": "Estimación exploratoria: 5 eventos; se requieren 10.",
-            "raw_ensemble_probability_pct": 68,
+            "raw_ensemble_probability_pct": 50,
             "classification_uncertainty": "Muy alta",
-            "scenario_min_m": 6.36,
-            "scenario_central_m": 10.14,
-            "scenario_max_m": 14.35,
+            "scenario_min_m": 6.0,
+            "scenario_central_m": 11.29,
+            "scenario_max_m": 15.71,
             "validation": {
               "sample_size": 103,
               "event_count": 5,
@@ -2422,15 +2422,15 @@
               "calibration_sample_size": 103,
               "calibration_event_count": 16,
               "calibration_parameters": {
-                "intercept": -0.154584,
-                "slope": 0.658764
+                "intercept": -0.194173,
+                "slope": 0.674247
               },
               "reference": "frecuencia del evento en el bloque de calibración",
               "reference_probability": 0.1587,
-              "brier_score": 0.0363,
+              "brier_score": 0.0379,
               "reference_brier_score": 0.0583,
-              "brier_skill_score": 0.377,
-              "reliability_error": 0.053,
+              "brier_skill_score": 0.35,
+              "reliability_error": 0.04,
               "enabled": false,
               "reason": "estimación calculada pero con evidencia insuficiente para considerarla validada"
             }
@@ -2443,21 +2443,21 @@
         "rows": [
           {
             "horizon_days": 7,
-            "classification": "ALTO",
-            "central_estimate_pct": 50,
+            "classification": "MEDIO",
+            "central_estimate_pct": 27,
             "plausible_interval_pct": [
-              38,
-              62
+              18,
+              40
             ],
             "estimate_basis": "raw_analog_frequency",
             "estimate_status": "exploratory",
             "evidence_confidence": "Muy baja",
             "confidence_reason": "Estimación exploratoria: 2 eventos; se requieren 10.",
-            "raw_ensemble_probability_pct": 50,
+            "raw_ensemble_probability_pct": 27,
             "classification_uncertainty": "Moderada",
-            "scenario_min_m": 8.84,
-            "scenario_central_m": 11.7,
-            "scenario_max_m": 14.76,
+            "scenario_min_m": 8.22,
+            "scenario_central_m": 10.59,
+            "scenario_max_m": 13.93,
             "validation": {
               "sample_size": 103,
               "event_count": 2,
@@ -2465,36 +2465,36 @@
               "calibration_sample_size": 103,
               "calibration_event_count": 10,
               "calibration_parameters": {
-                "intercept": 1.671863,
-                "slope": 1.480004
+                "intercept": 2.768127,
+                "slope": 2.95542
               },
               "reference": "frecuencia del evento en el bloque de calibración",
               "reference_probability": 0.101,
-              "brier_score": 0.0056,
+              "brier_score": 0.0064,
               "reference_brier_score": 0.0257,
-              "brier_skill_score": 0.781,
-              "reliability_error": 0.018,
+              "brier_skill_score": 0.751,
+              "reliability_error": 0.012,
               "enabled": false,
               "reason": "estimación calculada pero con evidencia insuficiente para considerarla validada"
             }
           },
           {
             "horizon_days": 14,
-            "classification": "ALTO",
-            "central_estimate_pct": 58,
+            "classification": "MEDIO",
+            "central_estimate_pct": 39,
             "plausible_interval_pct": [
-              46,
-              70
+              27,
+              51
             ],
             "estimate_basis": "raw_analog_frequency",
             "estimate_status": "exploratory",
             "evidence_confidence": "Muy baja",
             "confidence_reason": "Estimación exploratoria: 3 eventos; se requieren 10.",
-            "raw_ensemble_probability_pct": 58,
+            "raw_ensemble_probability_pct": 39,
             "classification_uncertainty": "Alta",
-            "scenario_min_m": 7.94,
-            "scenario_central_m": 11.32,
-            "scenario_max_m": 15.11,
+            "scenario_min_m": 7.01,
+            "scenario_central_m": 10.38,
+            "scenario_max_m": 13.19,
             "validation": {
               "sample_size": 103,
               "event_count": 3,
@@ -2502,15 +2502,15 @@
               "calibration_sample_size": 103,
               "calibration_event_count": 12,
               "calibration_parameters": {
-                "intercept": 0.844443,
-                "slope": 1.174969
+                "intercept": 0.929603,
+                "slope": 1.420119
               },
               "reference": "frecuencia del evento en el bloque de calibración",
               "reference_probability": 0.1202,
-              "brier_score": 0.0207,
+              "brier_score": 0.0192,
               "reference_brier_score": 0.0366,
-              "brier_skill_score": 0.434,
-              "reliability_error": 0.028,
+              "brier_skill_score": 0.475,
+              "reliability_error": 0.013,
               "enabled": false,
               "reason": "estimación calculada pero con evidencia insuficiente para considerarla validada"
             }
@@ -2518,20 +2518,20 @@
           {
             "horizon_days": 21,
             "classification": "ALTO",
-            "central_estimate_pct": 62,
+            "central_estimate_pct": 45,
             "plausible_interval_pct": [
-              49,
-              73
+              33,
+              58
             ],
             "estimate_basis": "raw_analog_frequency",
             "estimate_status": "exploratory",
             "evidence_confidence": "Muy baja",
             "confidence_reason": "Estimación exploratoria: 4 eventos; se requieren 10.",
-            "raw_ensemble_probability_pct": 62,
+            "raw_ensemble_probability_pct": 45,
             "classification_uncertainty": "Muy alta",
-            "scenario_min_m": 6.16,
-            "scenario_central_m": 11.2,
-            "scenario_max_m": 14.53,
+            "scenario_min_m": 6.38,
+            "scenario_central_m": 11.29,
+            "scenario_max_m": 14.96,
             "validation": {
               "sample_size": 103,
               "event_count": 4,
@@ -2539,15 +2539,15 @@
               "calibration_sample_size": 103,
               "calibration_event_count": 14,
               "calibration_parameters": {
-                "intercept": 0.215149,
-                "slope": 0.826328
+                "intercept": 0.431668,
+                "slope": 1.052104
               },
               "reference": "frecuencia del evento en el bloque de calibración",
               "reference_probability": 0.1394,
-              "brier_score": 0.0312,
+              "brier_score": 0.0317,
               "reference_brier_score": 0.0474,
-              "brier_skill_score": 0.343,
-              "reliability_error": 0.035,
+              "brier_skill_score": 0.333,
+              "reliability_error": 0.025,
               "enabled": false,
               "reason": "estimación calculada pero con evidencia insuficiente para considerarla validada"
             }
@@ -2555,20 +2555,20 @@
           {
             "horizon_days": 28,
             "classification": "ALTO",
-            "central_estimate_pct": 63,
+            "central_estimate_pct": 45,
             "plausible_interval_pct": [
-              50,
-              74
+              35,
+              59
             ],
             "estimate_basis": "raw_analog_frequency",
             "estimate_status": "exploratory",
             "evidence_confidence": "Baja",
             "confidence_reason": "Estimación exploratoria: 5 eventos; se requieren 10.",
-            "raw_ensemble_probability_pct": 63,
+            "raw_ensemble_probability_pct": 47,
             "classification_uncertainty": "Muy alta",
-            "scenario_min_m": 6.36,
-            "scenario_central_m": 10.14,
-            "scenario_max_m": 14.35,
+            "scenario_min_m": 6.0,
+            "scenario_central_m": 11.29,
+            "scenario_max_m": 15.71,
             "validation": {
               "sample_size": 103,
               "event_count": 5,
@@ -2576,15 +2576,15 @@
               "calibration_sample_size": 103,
               "calibration_event_count": 16,
               "calibration_parameters": {
-                "intercept": 0.075702,
-                "slope": 0.702384
+                "intercept": -0.092888,
+                "slope": 0.661855
               },
               "reference": "frecuencia del evento en el bloque de calibración",
               "reference_probability": 0.1587,
-              "brier_score": 0.0372,
+              "brier_score": 0.0382,
               "reference_brier_score": 0.0583,
-              "brier_skill_score": 0.362,
-              "reliability_error": 0.047,
+              "brier_skill_score": 0.345,
+              "reliability_error": 0.039,
               "enabled": false,
               "reason": "estimación calculada pero con evidencia insuficiente para considerarla validada"
             }
@@ -2598,107 +2598,114 @@
       "source_id": "geoglows_ecmwf",
       "source_name": "GEOGLOWS ECMWF Streamflow Service",
       "river_id": 640460565,
-      "generated_at": "2026-12-25T06:35:38+00:00",
-      "retrieved_at": "2026-12-25T03:33:34-03:00",
-      "valid_until": "2027-01-07",
+      "generated_at": "2026-12-25T14:58:32+00:00",
+      "retrieved_at": "2026-12-25T11:56:22-03:00",
+      "valid_until": "2027-01-08",
       "unit": "m3/s",
       "daily": [
         {
           "date": "2026-12-25",
-          "p10_m3s": 11381,
-          "median_m3s": 11534,
-          "p90_m3s": 11775,
+          "p10_m3s": 11536,
+          "median_m3s": 11548,
+          "p90_m3s": 11612,
           "member_count": 51
         },
         {
           "date": "2026-12-26",
-          "p10_m3s": 11427,
-          "median_m3s": 11900,
-          "p90_m3s": 12571,
+          "p10_m3s": 11541,
+          "median_m3s": 11717,
+          "p90_m3s": 12380,
           "member_count": 51
         },
         {
           "date": "2026-12-27",
-          "p10_m3s": 11241,
-          "median_m3s": 12269,
-          "p90_m3s": 13638,
+          "p10_m3s": 11390,
+          "median_m3s": 12116,
+          "p90_m3s": 13305,
           "member_count": 51
         },
         {
           "date": "2026-12-28",
-          "p10_m3s": 11210,
-          "median_m3s": 12510,
-          "p90_m3s": 14055,
+          "p10_m3s": 11063,
+          "median_m3s": 12462,
+          "p90_m3s": 14023,
           "member_count": 51
         },
         {
           "date": "2026-12-29",
-          "p10_m3s": 10886,
-          "median_m3s": 12533,
-          "p90_m3s": 14347,
+          "p10_m3s": 10501,
+          "median_m3s": 12080,
+          "p90_m3s": 13744,
           "member_count": 51
         },
         {
           "date": "2026-12-30",
-          "p10_m3s": 9903,
-          "median_m3s": 11679,
-          "p90_m3s": 13992,
+          "p10_m3s": 9458,
+          "median_m3s": 10809,
+          "p90_m3s": 12702,
           "member_count": 51
         },
         {
           "date": "2026-12-31",
-          "p10_m3s": 8798,
-          "median_m3s": 10026,
-          "p90_m3s": 11680,
+          "p10_m3s": 8074,
+          "median_m3s": 9253,
+          "p90_m3s": 10745,
           "member_count": 51
         },
         {
           "date": "2027-01-01",
-          "p10_m3s": 7497,
-          "median_m3s": 8584,
-          "p90_m3s": 9739,
+          "p10_m3s": 6920,
+          "median_m3s": 7860,
+          "p90_m3s": 9292,
           "member_count": 51
         },
         {
           "date": "2027-01-02",
-          "p10_m3s": 6860,
-          "median_m3s": 8381,
-          "p90_m3s": 10267,
+          "p10_m3s": 6430,
+          "median_m3s": 7729,
+          "p90_m3s": 9834,
           "member_count": 51
         },
         {
           "date": "2027-01-03",
-          "p10_m3s": 6659,
-          "median_m3s": 8631,
-          "p90_m3s": 10895,
+          "p10_m3s": 6765,
+          "median_m3s": 8049,
+          "p90_m3s": 10396,
           "member_count": 51
         },
         {
           "date": "2027-01-04",
-          "p10_m3s": 6415,
-          "median_m3s": 8640,
-          "p90_m3s": 11287,
+          "p10_m3s": 6671,
+          "median_m3s": 8703,
+          "p90_m3s": 11499,
           "member_count": 51
         },
         {
           "date": "2027-01-05",
-          "p10_m3s": 6752,
-          "median_m3s": 9125,
-          "p90_m3s": 11948,
+          "p10_m3s": 7338,
+          "median_m3s": 8482,
+          "p90_m3s": 11987,
           "member_count": 51
         },
         {
           "date": "2027-01-06",
-          "p10_m3s": 6907,
-          "median_m3s": 9401,
-          "p90_m3s": 12590,
+          "p10_m3s": 7105,
+          "median_m3s": 8996,
+          "p90_m3s": 11859,
           "member_count": 51
         },
         {
           "date": "2027-01-07",
-          "p10_m3s": 7353,
-          "median_m3s": 9392,
-          "p90_m3s": 13790,
+          "p10_m3s": 7361,
+          "median_m3s": 9616,
+          "p90_m3s": 12675,
+          "member_count": 51
+        },
+        {
+          "date": "2027-01-08",
+          "p10_m3s": 7360,
+          "median_m3s": 10020,
+          "p90_m3s": 13688,
           "member_count": 51
         }
       ],
